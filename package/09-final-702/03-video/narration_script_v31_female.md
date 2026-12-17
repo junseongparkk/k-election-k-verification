@@ -2,10 +2,10 @@
 
 **v3.1** rewrote every cue so that each number is followed by what it means (So what); each slide carries the same line on screen.
 
-- File: `03-video/demo_520_v3_female.mp4` (1920×1080 · **60 fps** · H.264/AAC · English narration · English/Korean dual subtitles)
+- File: `03-video/demo_520_v31_female.mp4` (1920×1080 · **60 fps** · H.264/AAC · English narration · English/Korean dual subtitles)
 - Narration: media-generation `speech`, voice `Kore` (female, news-anchor delivery)
 - Motion: 60 fps, slow eased zoom/pan per slide — `cubic-bezier(0.22, 1, 0.36, 1)`, 0.5 s cross-dissolve between slides, subpixel BICUBIC downscale from a 1.6× master
-- Score: `bgm/bgm_keynote_695.mp3` — minimal tech instrumental, side-chain ducked to −27 dBFS under the voice and lifted in the gaps/head/tail; final mix −14.0 LUFS, −1.5 dBTP
+- Score: `bgm/bgm_keynote_695.mp3` — minimal tech instrumental, side-chain ducked to −27 dBFS under the voice and lifted in the gaps/head/tail; final mix −14.0 LUFS, −1.9 dBTP
 - Subtitles: **English above, Korean below**, in a translucent dark glass band (fill alpha 0.45, backdrop Gaussian blur 22px, 1 px white highlight at 0.18), text with a light drop shadow; 0.3 s eased fade-in per cue
 - Prepared by Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) · 2022390635@korea.ac.kr · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3 · 2026-12-17
 - Affiliation appears in English only, as above, on the cover, the closing card and this script.

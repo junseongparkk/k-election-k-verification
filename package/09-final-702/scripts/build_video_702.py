@@ -645,13 +645,13 @@ def export_script(cues, timing):
     lines = ["# Demo video narration script (v3.1, female anchor, 1080p60) — “K Is Not a Number Without a Unit”", "",
              "**v3.1** rewrote every cue so that each number is followed by what it means (So what); each slide "
              "carries the same line on screen.", "",
-             "- File: `03-video/demo_520_v3_female.mp4` "
+             "- File: `03-video/demo_520_v31_female.mp4` "
              "(1920×1080 · **60 fps** · H.264/AAC · English narration · English/Korean dual subtitles)",
              f"- Narration: media-generation `speech`, voice `{VOICE}` (female, news-anchor delivery)",
              "- Motion: 60 fps, slow eased zoom/pan per slide — `cubic-bezier(0.22, 1, 0.36, 1)`, "
              "0.5 s cross-dissolve between slides, subpixel BICUBIC downscale from a 1.6× master",
              "- Score: `bgm/bgm_keynote_695.mp3` — minimal tech instrumental, side-chain ducked to "
-             "−27 dBFS under the voice and lifted in the gaps/head/tail; final mix −14.0 LUFS, −1.5 dBTP",
+             "−27 dBFS under the voice and lifted in the gaps/head/tail; final mix −14.0 LUFS, −1.9 dBTP",
              f"- Subtitles: **English above, Korean below**, in a translucent dark glass band "
              f"(fill alpha {GLASS_ALPHA/255:.2f}, backdrop Gaussian blur {BLUR_RADIUS}px, 1 px white highlight "
              f"at {BORDER_ALPHA/255:.2f}), text with a light drop shadow; 0.3 s eased fade-in per cue",
