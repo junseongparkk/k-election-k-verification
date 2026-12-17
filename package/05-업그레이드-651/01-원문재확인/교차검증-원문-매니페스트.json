@@ -1,0 +1,97 @@
+{
+  "fetched_at_kst": "2026-12-17T10:38~10:44+09:00",
+  "note": "NEC 국가선거정보 개방포털(XLSX)과 행안부 주민등록인구통계(XLSX)는 v1의 어떤 파일에도 손대지 않고 새로 내려받은 1차 공식 출처다.",
+  "files": [
+    {
+      "file": "competition_EN_live.html",
+      "url": "https://app.ohmycodellc.com/en/competition",
+      "desc": "컴피티션 안내(영문) — 2026-12-17 재확인",
+      "bytes": 47064,
+      "sha256": "a998f51410306aeeee9e4418974531cf10d16b0f92666b294780b186564049b5"
+    },
+    {
+      "file": "competition_KR_live.html",
+      "url": "https://app.ohmycodellc.com/kr/competition",
+      "desc": "컴피티션 안내(국문) — 2026-12-17 재확인, v1 보관본과 본문 동일",
+      "bytes": 46801,
+      "sha256": "36f6174dc5dcd0aad51ffdf6f995d49bf8ed8454dce9c8a6f5e53c4df1833db3"
+    },
+    {
+      "file": "guide_EN_live.html",
+      "url": "https://app.ohmycodellc.com/en/competition/guide",
+      "desc": "공식 참가자 가이드(영문) — 2026-12-17 재확인, v1 보관본과 본문 동일",
+      "bytes": 49289,
+      "sha256": "133e599b88611481c504017d698dc7c97711f7ee292b523193b79563182664e3"
+    },
+    {
+      "file": "mois_official/mois_2012-11.xlsx",
+      "url": "https://jumin.mois.go.kr/downloadExcel2.do?searchYearMonth=month&xlsStats=2 (POST: 2012-11, state=2)",
+      "desc": "행안부 주민등록인구 2012-11 (시군구)",
+      "bytes": 21126,
+      "sha256": "71a023d8af1c2deae465ac939d546611ce32597e2948da7dbf4ce573606300bc"
+    },
+    {
+      "file": "mois_official/mois_2017-04.xlsx",
+      "url": "https://jumin.mois.go.kr/downloadExcel2.do?searchYearMonth=month&xlsStats=2 (POST: 2017-04, state=2)",
+      "desc": "행안부 주민등록인구 2017-04 (시군구)",
+      "bytes": 21024,
+      "sha256": "dd185b01069eb320c39561c45e3bf9dedc75914d7680d7c9361a27e41fcdbdf3"
+    },
+    {
+      "file": "mois_official/mois_2022-02.xlsx",
+      "url": "https://jumin.mois.go.kr/downloadExcel2.do?searchYearMonth=month&xlsStats=2 (POST: 2022-02, state=2)",
+      "desc": "행안부 주민등록인구 2022-02 (시군구)",
+      "bytes": 21628,
+      "sha256": "148ac6daf6d4af1cb5c755068fbf32cc24040caad8c7925a0081aed37f2cb947"
+    },
+    {
+      "file": "mois_official/mois_2025-05.xlsx",
+      "url": "https://jumin.mois.go.kr/downloadExcel2.do?searchYearMonth=month&xlsStats=2 (POST: 2025-05, state=2)",
+      "desc": "행안부 주민등록인구 2025-05 (시군구)",
+      "bytes": 21799,
+      "sha256": "32efe6f128fc886509f479ca2ff9eb3645e15761ef5fbbf02aaf44172060c82a"
+    },
+    {
+      "file": "mois_statMonth.html",
+      "url": "https://jumin.mois.go.kr/statMonth.do",
+      "desc": "행정안전부 주민등록 인구통계 — 월별 시군구 인구 파일 양식",
+      "bytes": 90024,
+      "sha256": "bf98bfbc9b4316020f74a0d1b693acbefb97c373dbcfb284fd6442c2e92eaf15"
+    },
+    {
+      "file": "nec_official/nec_18_개표결과.xlsx",
+      "url": "http://data.nec.go.kr/file-download.do?attachFileId=4",
+      "desc": "NEC 공식 제18대 대통령선거 개표결과 XLSX (17,871행)",
+      "bytes": 1711159,
+      "sha256": "2e115c6b130afa1b8ae495e59b9b526038016788f12ce09827aacb38ebbfa269"
+    },
+    {
+      "file": "nec_official/nec_19_개표결과.xlsx",
+      "url": "http://data.nec.go.kr/file-download.do?attachFileId=5",
+      "desc": "NEC 공식 제19대 대통령선거 개표결과 XLSX (22,214행)",
+      "bytes": 2917944,
+      "sha256": "9f8f4c9fbd5a3d4909226b3fe13dc24e74f4df4336bf660f6dac1745fcc02a60"
+    },
+    {
+      "file": "nec_official/nec_20_개표결과.xlsx",
+      "url": "http://data.nec.go.kr/file-download.do?attachFileId=6",
+      "desc": "NEC 공식 제20대 대통령선거 개표결과 XLSX (전국+22,752행)",
+      "bytes": 2805137,
+      "sha256": "972e67ac119961ed8ebb6c4e51758de52dcd9e492e4e67f9419a78b547efc39a"
+    },
+    {
+      "file": "nec_official/nec_21_개표결과.xlsx",
+      "url": "http://data.nec.go.kr/file-download.do?attachFileId=66",
+      "desc": "NEC 공식 제21대 대통령선거 개표결과 XLSX (22,686행, 비투표구 1행 포함)",
+      "bytes": 5610356,
+      "sha256": "c179b9545c0aed310e77e1113c693d5169eee01c06f8b5dfa89598ebd16606d0"
+    },
+    {
+      "file": "nec_opendata_file8.html",
+      "url": "http://data.nec.go.kr/open-data/file.do?dataId=8",
+      "desc": "중앙선거관리위원회 국가선거정보 개방포털 — 대통령선거 개표결과 파일 목록",
+      "bytes": 39911,
+      "sha256": "746f808c19f308eafdd74f8674680f8bd891fc0338b3c50e64847c526cb209dc"
+    }
+  ]
+}
