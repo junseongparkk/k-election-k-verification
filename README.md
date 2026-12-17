@@ -4,16 +4,41 @@
 
 **Entry for the 18th–21st Presidential Election Data Analysis Competition** (Electoral Insights Hub / OhMyCode LLC, 2026)
 **Topic 1** — ballot-sorter operation and K-value analysis · **Elections covered:** 18th (2012), 19th (2017); the 20th and 21st archives were checked for whether the metric exists at all
-**Author:** Junseong Park (박준성), individual entry · Korean title: 「K는 단위 없이는 숫자가 아니다 — 18·19대 대선 투표지분류기 아카이브 재계산, 공식 원자료 대조와 통계 감사」
+**Author:** Junseong Park (박준성), individual entry · 2022390635@korea.ac.kr · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3 · Korean title: 「K는 단위 없이는 숫자가 아니다 — 18·19대 대선 투표지분류기 아카이브 재계산, 공식 원자료 대조와 통계 감사」
 
 ![The same ballots under different aggregation rules](package/05-업그레이드-651/03-분석/figs/f5_집계방식.png)
 
 ---
 
-## Final submission set (v3, 17 December 2026)
+## Final submission set (v3.1, 18 December 2026)
 
-The submission is made from one self-contained folder, [`package/08-final-695/`](package/08-final-695/), which
-adds three things to the audited v2 package below and changes no number in it:
+The submission is made from one self-contained folder, [`package/09-final-702/`](package/09-final-702/). It
+keeps every number of the audited v3 set and adds **what each number means** — the interpretation layer asked
+for in review — in the report, the appendix and the video:
+
+| Deliverable | Link | What it adds |
+|---|---|---|
+| English technical report (6 pp.) | [PDF](package/09-final-702/01-report/Election_Data_Analysis_v31_EN.pdf) | six "So what" boxes: zero mismatches ends the tampering argument, 1.394 vs 1.481 is a choice of unit, 88.3% weighting makes both compatible, unit-level K cannot judge a machine, 2025's turnout was not carried by early voting, averaging +37.1/−14.4 describes neither electorate |
+| English appendix, 18th–21st elections (9 pp.) | [PDF](package/09-final-702/02-appendix/Appendix_18-21_Election_Structure_v31_EN.pdf) · [Markdown](package/09-final-702/02-appendix/Appendix_18-21_Election_Structure_v31_EN.md) | seven "So what" boxes after the ten numbers and each results section, incl. the 31.2-point provincial spread that makes "the early electorate" seventeen local habits |
+| Demo video (2 min 46 s, 1080p60) | [MP4](https://junseongparkk.github.io/k-election-k-verification/video/demo_520_v31_female.mp4) · [script](package/09-final-702/03-video/narration_script_v31_female.md) | narration rewritten so every cue says what its number means (22 cues re-recorded, voice Kore), a **SO WHAT** line on every slide, same glass subtitles and ducked score at −14.0 LUFS |
+| Submission set guide | [README](package/09-final-702/00-README.md) | what each file establishes, and how to rebuild it |
+| Self-check | [verify_702.py](package/09-final-702/04-evidence/verify_702.py) | **73 PASS / 0 FAIL** — the v3 checks plus a check that the interpretation is present everywhere and that its arithmetic re-derives from the JSON |
+
+One number new to this version, from the same four files: in 2022 the count set aside **307,542 ballots —
+60,465 more than the 247,077-vote margin** between first and second place.
+
+```bash
+cd package/09-final-702
+python3 scripts/build_report_en_702.py && python3 scripts/build_appendix_en_702.py
+python3 scripts/build_video_702.py --tts && python3 scripts/mix_audio_702.py
+python3 scripts/build_video_702.py --segments 0-6 && python3 scripts/build_video_702.py --finalize
+python3 04-evidence/verify_702.py
+```
+
+## Previous set (v3, 17 December 2026)
+
+The v3 set is kept as delivered, in [`package/08-final-695/`](package/08-final-695/); it adds three things to
+the audited v2 package below and changes no number in it:
 
 | Deliverable | Link | What it adds |
 |---|---|---|
