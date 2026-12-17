@@ -6,7 +6,7 @@
 20th (2022), 21st (2025)
 **Author:** Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) · @junseongparkk
 **Contact:** 2022390635@korea.ac.kr · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3
-**Prepared:** 2026-12-18 (KST) · individual entry · no external funding
+**Prepared:** 2026-12-17 (KST) · individual entry · no external funding
 
 This folder is the set that goes to the entry form. It is self-contained: the report, the appendix, the
 video, the data behind them and the check that re-derives every number.

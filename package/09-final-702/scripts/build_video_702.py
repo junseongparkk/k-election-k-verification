@@ -655,7 +655,7 @@ def export_script(cues, timing):
              f"- Subtitles: **English above, Korean below**, in a translucent dark glass band "
              f"(fill alpha {GLASS_ALPHA/255:.2f}, backdrop Gaussian blur {BLUR_RADIUS}px, 1 px white highlight "
              f"at {BORDER_ALPHA/255:.2f}), text with a light drop shadow; 0.3 s eased fade-in per cue",
-             f"- Prepared by {BYLINE} · {CONTACT} · 2026-12-18",
+             f"- Prepared by {BYLINE} · {CONTACT} · 2026-12-17",
              "- Affiliation appears in English only, as above, on the cover, the closing card and this script.",
              "",
              "| Cue | Start (s) | Narration (s) | On screen (s) | Slide |",

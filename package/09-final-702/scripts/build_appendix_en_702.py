@@ -575,7 +575,7 @@ def build_pdf():
                       Spacer(1, 1.2 * mm),
                       P(CONTACT, st("ct", fontSize=8.4, leading=12, alignment=TA_CENTER, textColor=GREY)),
                       Spacer(1, 2 * mm),
-                      P("18 December 2026 · v3.1 · every figure recomputed from the primary files, each followed by what it means",
+                      P("17 December 2026 · v3.1 · every figure recomputed from the primary files, each followed by what it means",
                         st("dt", fontSize=8.6, leading=12, alignment=TA_CENTER, textColor=GREY))]
         elif kind == "h1":
             story += [P(blk[1], S_H1), HRFlowable(width="100%", thickness=.6,
@@ -619,7 +619,7 @@ def build_md():
            "",
            "**Appendix — turnout, early voting and the 1st–2nd vote margin in the 18th–21st presidential "
            "elections**  ",
-           f"Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) · 2026-12-18  ",
+           f"Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) · 2026-12-17  ",
            f"{CONTACT}  ",
            "Sources: National Election Commission count files (XLSX, four elections); Ministry of the Interior "
            "and Safety resident-registration population (XLSX, four months). Every value recomputed.",

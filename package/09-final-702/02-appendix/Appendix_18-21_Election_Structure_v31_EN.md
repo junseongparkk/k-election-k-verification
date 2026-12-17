@@ -1,7 +1,7 @@
 # Where early voting grew, and where the margin split
 
 **Appendix — turnout, early voting and the 1st–2nd vote margin in the 18th–21st presidential elections**  
-Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) · 2026-12-18  
+Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) · 2026-12-17  
 2022390635@korea.ac.kr  ·  github.com/junseongparkk  ·  linkedin.com/in/junseong-park-970b592b3  
 Sources: National Election Commission count files (XLSX, four elections); Ministry of the Interior and Safety resident-registration population (XLSX, four months). Every value recomputed.
 

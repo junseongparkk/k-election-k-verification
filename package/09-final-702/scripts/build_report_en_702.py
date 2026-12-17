@@ -38,7 +38,7 @@ E = R653["elections"]
 ELS = ["18", "19", "20", "21"]
 YEAR = {"18": "2012", "19": "2017", "20": "2022", "21": "2025"}
 AUTHOR = "Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026)"
-DATE = "18 December 2026"
+DATE = "17 December 2026"
 # invalid ballots vs the winning margin, both from the same four count files
 INV20, MAR20 = E["20"]["national"]["invalid"], E["20"]["national"]["top1"] - E["20"]["national"]["top2"]
 INV_GAP20 = INV20 - MAR20
@@ -539,7 +539,7 @@ story += [P("1. National Election Commission, ballot-count results by counting u
             "3. Competition rules and participant guide, OhMyCode LLC / Electoral Insights Hub, "
             "app.ohmycodellc.com (read 17 December 2026).")]
 story += [P(f"Prepared by Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026) "
-            "(@junseongparkk · linkedin.com/in/junseong-park-970b592b3) · 18 December 2026 · v3.1 · individual "
+            "(@junseongparkk · linkedin.com/in/junseong-park-970b592b3) · 17 December 2026 · v3.1 · individual "
             "entry · no external funding.", S_SMALL)]
 
 # ------------------------------------------------------------------ build
