@@ -10,6 +10,32 @@
 
 ---
 
+## Final submission set (v3, 17 December 2026)
+
+The submission is made from one self-contained folder, [`package/08-final-695/`](package/08-final-695/), which
+adds three things to the audited v2 package below and changes no number in it:
+
+| Deliverable | Link | What it adds |
+|---|---|---|
+| English technical report (6 pp.) | [PDF](package/08-final-695/01-report/Election_Data_Analysis_v3_EN.pdf) | the K result, the self-audit and the 18th–21st summary in one English document |
+| English appendix, 18th–21st elections (8 pp.) | [PDF](package/08-final-695/02-appendix/Appendix_18-21_Election_Structure_EN.pdf) · [Markdown](package/08-final-695/02-appendix/Appendix_18-21_Election_Structure_EN.md) | turnout, early voting, provincial structure and the signed channel margins 2012–2025 |
+| Korean appendix (7 pp.) | [PDF](package/08-final-695/02-appendix/Appendix_18-21_Turnout_Structure_KR.pdf) | the same analysis as produced in Korean |
+| Demo video (2 min 47 s, 1080p60) | [MP4](https://junseongparkk.github.io/k-election-k-verification/video/demo_520_v3_female.mp4) · [script](package/08-final-695/03-video/narration_script_female.md) | 60 fps with eased zoom/cross-dissolve, English subtitles above Korean in a translucent glass band, a ducked instrumental score mixed to −14.0 LUFS, one affiliation form |
+| Submission set guide | [README](package/08-final-695/00-README.md) | what each file establishes, and how to rebuild it |
+| Self-check | [verify_695.py](package/08-final-695/04-evidence/verify_695.py) | **58 PASS / 0 FAIL** — re-derives the appendix figures, re-renders video frames, re-measures the delivered loudness/true peak and asserts the affiliation |
+
+Reproducing the appendix and the video from the primary files:
+
+```bash
+cd package/08-final-695
+python3 scripts/make_figs_en_695.py && python3 scripts/build_appendix_en_695.py
+python3 scripts/mix_audio_695.py
+python3 scripts/build_video_695.py --segments 0-6 && python3 scripts/build_video_695.py --finalize
+python3 04-evidence/verify_695.py
+```
+
+---
+
 ## What this entry does
 
 The 2017 Project Boo explainer reports the 18th-election K value as **1.5**, and the number has since been quoted as a single value. This entry does not repeat that reading. It rebuilds K from the four raw counts in the published archives, checks the arithmetic against the National Election Commission's own open-portal result files, and asks the question the headline number hides:
@@ -86,6 +112,8 @@ package/                                   the complete audited package (source 
     05-출품/                                README_v2, entry-form values (Korean + English), scoring-criteria crosswalk
     06-증빙/                                verify_651_upgrade.py, its JSON/log output, SHA-256 sums, ledger entry
   06-증빙/                                  v1 verification output
+  08-final-695/                             **the submitted set (v3)** — English report, English and Korean appendix,
+                                            demo video, data, scripts and verify_695.py
 ```
 
 Machine-readable starting points: `package/05-업그레이드-651/03-분석/data/results_651.json` (all v2 numbers), `package/05-업그레이드-651/03-분석/tables/` (t1–t9), `package/05-업그레이드-651/04-보고서/651_분석보고서.pdf` (report), `package/03-출품/dashboard/index.html` (dashboard).

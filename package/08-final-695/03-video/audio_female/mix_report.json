@@ -1,0 +1,17 @@
+{
+ "narration_lufs": -17.15,
+ "bed_under_speech_dbfs": -27.0,
+ "bed_open_dbfs": -22.76,
+ "bed_target_db": -27.0,
+ "open_target_db": -15.5,
+ "attack_s": 0.02,
+ "release_s": 0.38,
+ "pre_mix_lufs": -16.63,
+ "gain_applied_db": 2.63,
+ "final_lufs": -14.06,
+ "final_true_peak": -1.96,
+ "final_lra": 3.4,
+ "seconds": 167.4,
+ "bgm": "bgm_keynote_695.mp3",
+ "bgm_source_seconds": 167.262
+}
