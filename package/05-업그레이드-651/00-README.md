@@ -2,7 +2,7 @@
 
 **대상** OhMyCode LLC(Electoral Insights Hub) 「18–21대 대선 데이터 분석 컴피티션」 · 주제 ① 투표지분류기 운영과 K값 분석
 **마감** 2026-12-31(목) · **발표** 2027-01-15(금) · **v2 작업일** 2026-12-17 KST
-**상태** **미제출** — 로컬 패키지 완성. GitHub 공개 저장소 게시·제출 폼 작성은 본인 단계(아래 §6).
+**상태** **제출 완료(2026-12-17 11:32 KST)** — 공개 저장소·Pages 대시보드 게시, 접수 폼 제출. 3분 발표 영상만 미제출(완성 후 재제출 예정).
 
 > v1(520호) 산출물은 **한 파일도 고치지 않았다** — `02-감사/v1_SHA256SUMS.txt`(110파일)과 `verify_651_upgrade.py`의 해시 대조로 불변 확인.
 > 이 폴더의 모든 것은 v1 위에 쌓은 v2다.
@@ -78,12 +78,14 @@ python3 06-증빙/verify_651_upgrade.py        # → FAIL 0, verify_651_upgrade.
 - v1 불변: `02-감사/v1_SHA256SUMS.txt`의 110파일 해시를 `verify_651_upgrade.py`가 재검증.
 - v1 자체검증: 재실행 **77 PASS / 0 FAIL** (`02-감사/v1_verify_520_rerun.log`).
 
-## 6. 남은 제출 단계 (미제출 — 실제 업로드·제출 0건)
+## 6. 제출 단계 (2026-12-17 완료)
 
 1. **GitHub 공개 저장소**: 사용자가 새 계정 **junseongparkk** 연결 후, v1 repo 자산 + v2 산출물(`README_v2.md`, `analysis/analyze_651.py · make_figs_651.py · build_report_651.py · verify_651_upgrade.py`, `data/results_651.json`, `figures/f1–f9`, `report/651_report.pdf`, `01-원문재확인/`)을 공개 저장소로 푸시. 가이드 3.3: **비공개 링크는 심사하지 않음**.
 2. (선택) GitHub Pages로 v1 대시보드 공개 · 3분 이내 발표 영상.
 3. **제출 폼** `https://forms.gle/97UHnHhM1gMDAuQH8` 에 `05-출품/참가신청_입력값_v2.md` 값 복사(연락 이메일 확정 필요).
-4. 권장 12-28(월) 제출(재제출 가능, 최신 제출 채택) → 2027-01-15(금) 발표 확인.
+4. ~~권장 12-28(월) 제출~~ → **2026-12-17 11:32 KST 제출 완료**(응답 기록 확인). 재제출 가능·최신 제출 채택 → 2027-01-15(금) 발표 확인.
+
+**제출 결과**: 저장소 <https://github.com/junseongparkk/k-election-k-verification> · 대시보드 <https://junseongparkk.github.io/k-election-k-verification/> · 폼 응답 "Your response has been recorded"(`06-증빙/제출확인_2026-12-17.png`). 입력값·판단·남은 일은 `05-출품/제출-기록_v2.md`.
 
 ## 7. 유의
 
