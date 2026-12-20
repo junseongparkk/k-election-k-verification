@@ -1,0 +1,131 @@
+Participant Guide (Official Rules) — 18th–21st Presidential Election Data Analysis Competition
+Election Insights Hub
+🇺🇸
+US
+🇰🇷
+Korea
+←
+Back to the competition page
+Official rules
+한국어
+18th–21st Presidential Election Data Analysis Competition — Participant Guide
+Official rules, approved by the organizer on November 3, 2026. In-kind prizes provided by OhMyCode LLC; judging panel: organizer plus invited experts (Sejin Kang, Research Fellow — Saesayon Institute for New Society; Pierre-Jérôme Bergeron, Data Science Consultant); questions:
+tcgyver@jnctv.com
+.
+Welcome to the 18th–21st Presidential Election Data Analysis Competition (the “Competition”)! We’re thrilled to have you on board.
+This guide is your all-in-one resource for the event, including schedule, rules, technical resources, problem statements, judging information, and more. Please read this carefully; most answers can be found here.
+Organizer: Electoral Insights Hub (OhMyCode LLC).
+Sponsor:
+JNC TV
+1. Your Goal: Problem Statements
+Theme:
+verify with the originals, not with claims.
+Analyze Korean presidential election data from the 18th (2012) through the 21st (2025) elections using the same public materials everyone else uses, and verify every figure against the original records. A strong entry does not just present a finding — it shows, figure by figure, where each number came from and how it was checked.
+Choose one of these topics (or propose your own under “Other”):
+Ballot-sorter operation and K-value analysis.
+The 18th/19th ballot-sorter operation results and unclassified-ballot patterns. Background: K compares the two leading candidates’ vote ratios between ballots the sorter classified and ballots it set aside. K = 1 means the two candidates’ unclassified rates are equal. The 2017 Project Boo post reports the 18th-election K value as 1.5. Your job is not to repeat that interpretation — it is to compute and verify from the original records yourself.
+Cross-election counting patterns.
+What changed from the 18th to the 21st election in how votes were counted, classified, and reported?
+Visualization and dashboards.
+Results anyone can check against the originals — an interactive result that lets a reader trace every figure back to its source.
+2. Schedule
+Entries open:
+November 3, 2026. Submit via the entry form:
+https://forms.gle/97UHnHhM1gMDAuQH8
+Submission deadline:
+December 31, 2026 (Thursday).
+Judging:
+early January 2027.
+Winners announced:
+January 15, 2027 (Friday).
+Rules:
+this guide (approved November 3, 2026).
+3. Rules
+3.1 Who can enter
+Anyone may enter. There are no nationality, age, or affiliation requirements. Entries may be written in Korean or English.
+3.2 Teams
+Solo entries and team entries are both welcome. Teams may have up to 5 members.
+3.3 What to submit
+Submit through the entry form. Each entry must include:
+Entry title, team name, team members, and a contact email.
+Topic (one of the three above, or “Other” with a description).
+Elections covered (18th, 19th, 20th, 21st — one or more).
+Analysis summary: what you analyzed and what you found.
+Deliverable link: a public GitHub repository or a public dashboard. The deliverable must be publicly accessible for judging; a private link is not judged.
+Verification method: how you verified every figure against the originals (required — see 3.5).
+What the analysis shows: why the results matter.
+Optional: a presentation video (under 3 minutes, recommended) and additional public data sources used.
+3.4 Data rules
+You must use at least one of the four published election archives (Section 4). Additional public sources are allowed if you cite them.
+Figures must come from the published archives or other cited public sources — never from memory, estimation, or an unverified third-party claim.
+Note: the 18th-election original scans in the Project Boo mirror are partially missing (see the archive index disclosure). Do not claim completeness for files that are missing.
+3.5 Verification rule (the core rule)
+Every figure in your entry must be traceable to an original record — a tally sheet, a sorter-operation record, or an official precinct result — and you must explain how you checked it. Entries with fabricated, unverifiable, or untraceable figures are disqualified. If a figure cannot be verified, say so and exclude it rather than presenting it as fact.
+3.6 Neutrality rule
+This competition deals only with officially published figures. Recommendations or evaluations of candidates, parties, or policy positions are not part of the competition and must not appear in entries.
+3.7 Originality and AI use
+Entries must be your own work. AI tools may be used for analysis and coding, but every figure must still be verified under 3.5 — AI output is not a source. Plagiarized entries are disqualified.
+3.8 One entry, resubmission
+One entry per team. You may resubmit before the deadline; the latest submission counts.
+3.9 Prizes
+Cash prize: $1,000 to the first-place entry.
+2nd–3rd place: Hub Contributor for 6 months — access to a separate sandbox cloud project ($100 cap each; Gemini API available), Google AI Pro for 6 months (Antigravity Pro + Gemini app), and winning work published on the Hub. Access is least-privilege and revoked at the end of the term.
+3.10 Disqualification
+Entries are disqualified for: fabricated or unverifiable figures; recommendations or evaluations of candidates, parties, or policies; plagiarism; private or inaccessible deliverables; late submissions (after December 31, 2026).
+3.11 Publication and privacy
+By entering, you agree that submitted materials may be published, shared, and promoted by the organizer (this consent is collected in the entry form). Contact emails are used only for competition administration.
+4. Technical Resources
+All four election archives are published in full:
+18th (2012):
+sorter results and the unclassified-ballot K value, 251 districts, 17,871 official precinct rows, 73,363 original scans.
+https://storage.googleapis.com/k18-archive/index.html
+19th (2017):
+ballot-sorter records, 13,949 counting units, 22,214 official precinct rows.
+https://storage.googleapis.com/k19-archive/index.html
+20th (2022):
+17,377 original tally sheets, 22,752 official precinct rows.
+https://storage.googleapis.com/k20-tally-archive/index.html
+21st (2025):
+18,949 original tally sheets, 22,685 official precinct rows.
+https://storage.googleapis.com/k21-tally-archive/index.html
+Helpful tools and background:
+Data exploration agent (ask questions, check figures, view tally sheets):
+https://app.ohmycodellc.com/kr/agent?lang=en
+An answer permalink may be included in your entry as a record of how a figure was retrieved. Agent output itself is not a source: every figure must still be verified directly against the original records (rule 3.7).
+Dashboard, 21st election compare view:
+https://k18to21-election2.vercel.app/?view=compare&election=21st
+Newstapa data portal, 18th/19th ballot-sorter operation results:
+https://data.newstapa.org/datasets/18-19대-대선-투표지-분류기-운영결과
+Project Boo archive, K-value explainer (HeeKyoung Chun, Hwashin Hyun Shin, 2017):
+http://www.projectboo.com/archive/153768
+Full code (public on GitHub):
+https://github.com/sechan9999/K18to21Election2
+5. Judging
+5.1 Criteria
+Verification rigor — 40%.
+Can every figure be traced to an original and re-checked? This is the most heavily weighted criterion.
+Analytical insight — 30%.
+Does the analysis say something substantive and well-supported?
+Reproducibility and clarity — 20%.
+Can another person reproduce the work from the deliverable and follow the reasoning?
+Presentation — 10%.
+Is the result readable and usable, including any dashboard or video?
+5.2 Process
+Judging takes place in early January 2027. Winners are announced on January 15, 2027, and notified via the contact email in the entry form. Judging panel: the organizer plus invited experts — Sejin Kang, Research Fellow at the Saesayon Institute for New Society, and Pierre-Jérôme Bergeron, Data Science Consultant, serve as online judges. Additional judges will be announced as confirmed.
+6. FAQ
+Do I need to be Korean to enter?
+No. The data is Korean; entries may be in Korean or English.
+Can I use AI tools?
+Yes, for analysis and coding — but every figure must still be verified against the originals. AI output is not a source.
+Can I enter as a team?
+Yes. Teams may have up to 5 members.
+What if I find an error in the published data?
+Report it in your entry with the original record cited. Documented, checkable corrections count as analysis, not as disqualification.
+Do I need to cover all four elections?
+No. Cover one or more, and say which ones.
+When will I hear back?
+Winners are announced January 15, 2027, and notified by email.
+7. Contact
+Questions about the competition:
+tcgyver@jnctv.com
+Electoral Insights Hub (OhMyCode LLC). This competition deals only with officially published figures.

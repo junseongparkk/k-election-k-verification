@@ -1,0 +1,630 @@
+{
+  "k18_identities": {
+    "max_abs_gap_by_district": {
+      "분류기개표 = 분류 + 미분류": 0.0,
+      "총투표 = 분류기개표 + 수개표": 0.0,
+      "총투표 = 박+문+기타+무효": 0.0,
+      "수개표계 = 후보별 합": 0.0,
+      "미분류계 = 유효 + 무효": 0.0,
+      "분류계 = 박+문+기타": 0.0,
+      "미분류계 = 박+문+기타+무효": 0.0
+    },
+    "checks_failing": 0,
+    "districts": 251
+  },
+  "k18_k_reproduce": {
+    "districts": 251,
+    "max_abs_diff_calc_vs_published": 2.220446049250313e-16,
+    "districts_diff_lt_1e_9": 251
+  },
+  "k18_aggregation": {
+    "label": "18대 구·시·군 251 (박근혜/문재인)",
+    "n_units": 251,
+    "n_used": 251,
+    "n_dropped": 0,
+    "pooled": 1.394017143056438,
+    "mean": 1.4809848446720222,
+    "median": 1.4666856600960156,
+    "sd": 0.20557594157830075,
+    "q25": 1.3560617692798647,
+    "q75": 1.5941843717391868,
+    "min": 0.9728131470551241,
+    "max": 2.1703285785191238,
+    "fe_invvar": 1.428724579501006,
+    "fe_se_log": 0.002368210100422885,
+    "cochran_q": 3393.664807529986,
+    "q_df": 250,
+    "q_pvalue": 0.0,
+    "i2": 0.9263333257175868,
+    "share_gt_1": 0.9920318725099602
+  },
+  "k18_weighted_means": {
+    "unweighted": 1.4809848446720222,
+    "by_u_moon": 1.4041963952655279,
+    "by_total_votes": 1.4561355003371834,
+    "by_electors": 1.456604686492398,
+    "pooled": 1.394017143056438
+  },
+  "k18_bootstrap": {
+    "reps": 5000,
+    "mean_k_ci95": [
+      1.455369309967256,
+      1.5067583340386226
+    ],
+    "pooled_k_ci95": [
+      1.334832948783739,
+      1.4555400271739107
+    ],
+    "mean_k_boot_sd": 0.013087305610125761,
+    "pooled_k_boot_sd": 0.03094587900015343,
+    "park_share_unweighted_minus_weighted": 0.008777096661058414,
+    "park_share_gap_ci95": [
+      -0.009784995059059803,
+      0.027169368981412576
+    ],
+    "mean_minus_pooled_point": 0.08696770161558409,
+    "mean_minus_pooled_ci95": [
+      0.0343814684540976,
+      0.13977221186935623
+    ],
+    "mean_minus_pooled_share_le_0": 0.0006,
+    "ci_overlap": null
+  },
+  "k18_direction": {
+    "districts_k_gt_1": 249,
+    "share_k_gt_1": 0.9920318725099602,
+    "median_u_rate_park": 0.04127579737335835,
+    "median_u_rate_moon": 0.027260347563184788,
+    "pooled_u_rate_park": 0.03677208904672651,
+    "pooled_u_rate_moon": 0.02665555232988376
+  },
+  "k18_dispersion_by_size": [
+    {
+      "decile": 1,
+      "n": 26,
+      "median_u": 156.5,
+      "obs_sd_logk": 0.13270569945314786,
+      "median_pred_se": 0.0886414330450887,
+      "ratio_obs_to_pred": 1.4971068821241333
+    },
+    {
+      "decile": 2,
+      "n": 25,
+      "median_u": 322.0,
+      "obs_sd_logk": 0.09878720164661141,
+      "median_pred_se": 0.06403056813815414,
+      "ratio_obs_to_pred": 1.542813136273684
+    },
+    {
+      "decile": 3,
+      "n": 25,
+      "median_u": 480.0,
+      "obs_sd_logk": 0.13818145479927246,
+      "median_pred_se": 0.053673561488768895,
+      "ratio_obs_to_pred": 2.574478960711163
+    },
+    {
+      "decile": 4,
+      "n": 25,
+      "median_u": 711.0,
+      "obs_sd_logk": 0.17280320542239685,
+      "median_pred_se": 0.04371903313136846,
+      "ratio_obs_to_pred": 3.952585248240779
+    },
+    {
+      "decile": 5,
+      "n": 25,
+      "median_u": 1001.0,
+      "obs_sd_logk": 0.1038694858491441,
+      "median_pred_se": 0.0389224371385708,
+      "ratio_obs_to_pred": 2.6686274931693066
+    },
+    {
+      "decile": 6,
+      "n": 25,
+      "median_u": 1323.0,
+      "obs_sd_logk": 0.11249238263310897,
+      "median_pred_se": 0.03599669679253468,
+      "ratio_obs_to_pred": 3.1250751501298493
+    },
+    {
+      "decile": 7,
+      "n": 25,
+      "median_u": 1770.0,
+      "obs_sd_logk": 0.11635716913122662,
+      "median_pred_se": 0.032445617116130525,
+      "ratio_obs_to_pred": 3.5862214830051418
+    },
+    {
+      "decile": 8,
+      "n": 25,
+      "median_u": 2216.0,
+      "obs_sd_logk": 0.08898718724010383,
+      "median_pred_se": 0.02826956493792201,
+      "ratio_obs_to_pred": 3.147808869203098
+    },
+    {
+      "decile": 9,
+      "n": 25,
+      "median_u": 2690.0,
+      "obs_sd_logk": 0.12706118308890704,
+      "median_pred_se": 0.025828062279336976,
+      "ratio_obs_to_pred": 4.919501188850656
+    },
+    {
+      "decile": 10,
+      "n": 25,
+      "median_u": 3713.0,
+      "obs_sd_logk": 0.11522333201554978,
+      "median_pred_se": 0.032855531930456844,
+      "ratio_obs_to_pred": 3.5069690017326605
+    }
+  ],
+  "k18_regression": {
+    "ols_logk_on_park_share": {
+      "const": 0.22769877732659533,
+      "slope": 0.2953294048955606,
+      "slope_se": 0.03630216997521259,
+      "t": 8.1353099579781,
+      "p": 1.9576443490247818e-14,
+      "n": 251
+    },
+    "wls_logk_on_park_share_w_umoon": {
+      "const": 0.2476757276441295,
+      "slope": 0.19468615876031364,
+      "slope_se": 0.037762694616061916,
+      "t": 5.15551553562881,
+      "p": 5.157471674853121e-07,
+      "n": 251
+    },
+    "spearman_k_park_share": {
+      "rho": 0.49543540125213437,
+      "p": 5.956112523525132e-17
+    },
+    "spearman_park_share_total": {
+      "rho": -0.27530335799658506,
+      "p": 9.614184488544746e-06
+    }
+  },
+  "k18_small_denominator": [
+    {
+      "cut_u_moon": 0,
+      "n": 251,
+      "share_kept": 1.0,
+      "mean_k": 1.4809848446720222,
+      "pooled_k": 1.394017143056438,
+      "share_of_unclassified_moon": 1.0
+    },
+    {
+      "cut_u_moon": 10,
+      "n": 251,
+      "share_kept": 1.0,
+      "mean_k": 1.4809848446720222,
+      "pooled_k": 1.394017143056438,
+      "share_of_unclassified_moon": 1.0
+    },
+    {
+      "cut_u_moon": 30,
+      "n": 251,
+      "share_kept": 1.0,
+      "mean_k": 1.4809848446720222,
+      "pooled_k": 1.394017143056438,
+      "share_of_unclassified_moon": 1.0
+    },
+    {
+      "cut_u_moon": 50,
+      "n": 251,
+      "share_kept": 1.0,
+      "mean_k": 1.4809848446720222,
+      "pooled_k": 1.394017143056438,
+      "share_of_unclassified_moon": 1.0
+    },
+    {
+      "cut_u_moon": 100,
+      "n": 247,
+      "share_kept": 0.9840637450199203,
+      "mean_k": 1.4814602276618158,
+      "pooled_k": 1.3918943393717984,
+      "share_of_unclassified_moon": 0.9991591367136927
+    },
+    {
+      "cut_u_moon": 300,
+      "n": 218,
+      "share_kept": 0.8685258964143426,
+      "mean_k": 1.468824185539488,
+      "pooled_k": 1.3691897273199742,
+      "share_of_unclassified_moon": 0.9833856092254715
+    },
+    {
+      "cut_u_moon": 1000,
+      "n": 138,
+      "share_kept": 0.549800796812749,
+      "mean_k": 1.3996122066803742,
+      "pooled_k": 1.2965675374135373,
+      "share_of_unclassified_moon": 0.8564713105454934
+    }
+  ],
+  "k18_extremes": {
+    "min3": [
+      {
+        "sido": "서울",
+        "sigungu": "강남구",
+        "u_park": 10725,
+        "u_moon": 7188,
+        "c_park": 186586,
+        "c_moon": 121652,
+        "k_calc": 0.9728
+      },
+      {
+        "sido": "전북",
+        "sigungu": "무주군",
+        "u_park": 212,
+        "u_moon": 772,
+        "c_park": 1620,
+        "c_moon": 5895,
+        "k_calc": 0.9993
+      },
+      {
+        "sido": "전남",
+        "sigungu": "광양시",
+        "u_park": 645,
+        "u_moon": 3692,
+        "c_park": 11492,
+        "c_moon": 67473,
+        "k_calc": 1.0257
+      }
+    ],
+    "max3": [
+      {
+        "sido": "경남",
+        "sigungu": "사천시",
+        "u_park": 2267,
+        "u_moon": 480,
+        "c_park": 44225,
+        "c_moon": 19439,
+        "k_calc": 2.0759
+      },
+      {
+        "sido": "경남",
+        "sigungu": "거창군",
+        "u_park": 886,
+        "u_moon": 149,
+        "c_park": 19857,
+        "c_moon": 6981,
+        "k_calc": 2.0905
+      },
+      {
+        "sido": "경남",
+        "sigungu": "거제시",
+        "u_park": 2230,
+        "u_moon": 816,
+        "c_park": 67593,
+        "c_moon": 53680,
+        "k_calc": 2.1703
+      }
+    ]
+  },
+  "k18_reconcile": {
+    "archive_districts": 251,
+    "nec_total_rows": 251,
+    "matched_districts": 251,
+    "unmatched": 0,
+    "field_gaps": {
+      "electors": {
+        "mismatched_districts": 0,
+        "max_abs_gap": 0.0
+      },
+      "total": {
+        "mismatched_districts": 0,
+        "max_abs_gap": 0.0
+      },
+      "v_park": {
+        "mismatched_districts": 0,
+        "max_abs_gap": 0.0
+      },
+      "v_moon": {
+        "mismatched_districts": 0,
+        "max_abs_gap": 0.0
+      },
+      "invalid": {
+        "mismatched_districts": 0,
+        "max_abs_gap": 0.0
+      }
+    },
+    "nec_national_total": 30721459,
+    "archive_national_total": 30721459,
+    "nec_rows_total": 17871,
+    "nec_district_total_rows": 251
+  },
+  "k18_universe": {
+    "total_ballots": 30721459,
+    "sorter_total": 29484122,
+    "hand_total": 1237337,
+    "sorter_share": 0.9597240157116236,
+    "classified": 28429779,
+    "unclassified": 1054343,
+    "u_park": 559138,
+    "u_moon": 374615,
+    "c_park": 14646362,
+    "c_moon": 13679305
+  },
+  "k19_units": {
+    "unit_rows": 13949,
+    "dropped_zero_or_nan": 616,
+    "zero_u_hong": 512,
+    "zero_u_moon": 81,
+    "median_u_moon": 17.0,
+    "share_u_moon_lt_30": 0.8168327478672306,
+    "units_sum_ballots": 21407312,
+    "national_row_ballots": 32545034.0
+  },
+  "k19_aggregation_units": {
+    "label": "19대 개표단위 13,949 (문재인/홍준표)",
+    "n_units": 13949,
+    "n_used": 13333,
+    "n_dropped": 616,
+    "pooled": 0.6270241998637562,
+    "mean": 0.7058981904327493,
+    "median": 0.6323692992213571,
+    "sd": 0.41308738901048114,
+    "q25": 0.4770186335403726,
+    "q75": 0.8345219638242893,
+    "min": 0.0529595015576324,
+    "max": 18.0,
+    "fe_invvar": 0.6373247382129956,
+    "fe_se_log": 0.0030266088209285782,
+    "cochran_q": 15951.823177252436,
+    "q_df": 13332,
+    "q_pvalue": 7.722528980596662e-52,
+    "i2": 0.16423346398349922,
+    "share_gt_1": 0.13792844821120528
+  },
+  "k19_aggregation_sigungu": {
+    "label": "19대 구·시·군 250 (문재인/홍준표)",
+    "n_units": 250,
+    "n_used": 250,
+    "n_dropped": 0,
+    "pooled": 0.6270241998637562,
+    "mean": 0.6651255785620481,
+    "median": 0.6366067633254476,
+    "sd": 0.1295730608013639,
+    "q25": 0.5796262975357483,
+    "q75": 0.7181737919134233,
+    "min": 0.4285819043232059,
+    "max": 1.1926984126984128,
+    "fe_invvar": 0.6104006763209996,
+    "fe_se_log": 0.002936838550529817,
+    "cochran_q": 2013.8987567567538,
+    "q_df": 249,
+    "q_pvalue": 3.0543932240300423e-273,
+    "i2": 0.8763592265179222,
+    "share_gt_1": 0.028
+  },
+  "k19_aggregation_swapped": {
+    "label": "19대 개표단위 (분자·분모 교환: 홍준표/문재인)",
+    "n_units": 13949,
+    "n_used": 13333,
+    "n_dropped": 616,
+    "pooled": 1.5948347770585032,
+    "mean": 1.7908680585606098,
+    "median": 1.5813544415127527,
+    "sd": 1.0549323215378716,
+    "q25": 1.1982908100074312,
+    "q75": 2.0963541666666665,
+    "min": 0.05555555555555555,
+    "max": 18.88235294117647,
+    "fe_invvar": 1.5690588173368494,
+    "fe_se_log": 0.0030266088209285782,
+    "cochran_q": 15951.823177252436,
+    "q_df": 13332,
+    "q_pvalue": 7.722528980596662e-52,
+    "i2": 0.16423346398349922,
+    "share_gt_1": 0.8614715367884197
+  },
+  "k19_direction": {
+    "units_k_lt_1": 11562,
+    "units_used": 13333,
+    "share_k_lt_1": 0.8671716792919822,
+    "sigungu_k_lt_1": 243,
+    "sigungu_n": 250
+  },
+  "k19_dispersion_by_size": [
+    {
+      "decile": 1,
+      "n": 1718,
+      "median_u": 4.0,
+      "obs_sd_logk": 0.661211454112418,
+      "median_pred_se": 0.5762679896390128,
+      "ratio_obs_to_pred": 1.147402711933758
+    },
+    {
+      "decile": 2,
+      "n": 1305,
+      "median_u": 8.0,
+      "obs_sd_logk": 0.5180401506201431,
+      "median_pred_se": 0.43105656191860875,
+      "ratio_obs_to_pred": 1.2017915892855806
+    },
+    {
+      "decile": 3,
+      "n": 1390,
+      "median_u": 11.0,
+      "obs_sd_logk": 0.4475945764753014,
+      "median_pred_se": 0.38882977038400546,
+      "ratio_obs_to_pred": 1.1511324763874438
+    },
+    {
+      "decile": 4,
+      "n": 976,
+      "median_u": 14.0,
+      "obs_sd_logk": 0.43143545940074435,
+      "median_pred_se": 0.363028808262893,
+      "ratio_obs_to_pred": 1.1884331204049061
+    },
+    {
+      "decile": 5,
+      "n": 1415,
+      "median_u": 16.0,
+      "obs_sd_logk": 0.40384697419093374,
+      "median_pred_se": 0.344936850922783,
+      "ratio_obs_to_pred": 1.1707852411551651
+    },
+    {
+      "decile": 6,
+      "n": 1316,
+      "median_u": 19.0,
+      "obs_sd_logk": 0.3922744168812441,
+      "median_pred_se": 0.3301280570381667,
+      "ratio_obs_to_pred": 1.1882492521254941
+    },
+    {
+      "decile": 7,
+      "n": 1485,
+      "median_u": 22.0,
+      "obs_sd_logk": 0.3904218597384338,
+      "median_pred_se": 0.3147956250456141,
+      "ratio_obs_to_pred": 1.24023915415553
+    },
+    {
+      "decile": 8,
+      "n": 1080,
+      "median_u": 26.0,
+      "obs_sd_logk": 0.38450124938697944,
+      "median_pred_se": 0.2961792977024059,
+      "ratio_obs_to_pred": 1.2982043389586175
+    },
+    {
+      "decile": 9,
+      "n": 1316,
+      "median_u": 32.0,
+      "obs_sd_logk": 0.38647402561790495,
+      "median_pred_se": 0.28377053726822377,
+      "ratio_obs_to_pred": 1.3619244243548951
+    },
+    {
+      "decile": 10,
+      "n": 1332,
+      "median_u": 45.0,
+      "obs_sd_logk": 0.4432200749943861,
+      "median_pred_se": 0.2619731756679372,
+      "ratio_obs_to_pred": 1.6918528924357794
+    }
+  ],
+  "k19_regression_sigungu": {
+    "ols_logk_on_hong_share": {
+      "const": -0.32249917389931043,
+      "slope": -0.23800272506288853,
+      "slope_se": 0.05001967819611676,
+      "t": -4.758181852544699,
+      "p": 3.3194816665346077e-06,
+      "n": 250
+    },
+    "spearman": {
+      "rho": -0.1251433782940527,
+      "p": 0.04809239035715724
+    },
+    "n": 250
+  },
+  "k19_national_row": {
+    "classified_moon": 12875595,
+    "classified_hong": 7416023,
+    "unclassified_moon": 428522,
+    "unclassified_hong": 396454,
+    "k_pooled_national": 0.6225641087419499,
+    "ballots_national_row": 32545034,
+    "units_share_of_national": 0.6577750694622104
+  },
+  "k19_universe": {
+    "nec_turnout_national": 32807908,
+    "nec_valid_national": 32672175,
+    "archive_national_ballots": 32545034,
+    "gap_vs_nec_turnout": -262874,
+    "coverage": 0.9919874805793774
+  },
+  "k19_hierarchy": {
+    "rows_total": 18137,
+    "rows_by_type": {
+      "투표구": 13949,
+      "구시군소계": 4149,
+      "시도합계": 33,
+      "전국요약": 6
+    },
+    "naive_sum_all_rows": 227512699.0,
+    "naive_sum_ratio_to_national": 6.990703988817464,
+    "sido_summary_rows": 33,
+    "sido_summary_duplicated": 16,
+    "sigungu_total_rows": 251,
+    "sigungu_total_duplicated": 2,
+    "unit_rows": 13949,
+    "unit_key_duplicates": 0,
+    "sigungu_with_gap": 3,
+    "sigungu_gap_detail": [
+      {
+        "시도": "경북",
+        "구시군": "봉화군",
+        "units": 14278.0,
+        "pre": 8530.0,
+        "total": 20649.0,
+        "gap": -2159.0
+      },
+      {
+        "시도": "서울",
+        "구시군": "송파구",
+        "units": 288225.0,
+        "pre": 55571.0,
+        "total": 440524.0,
+        "gap": 96728.0
+      },
+      {
+        "시도": "서울",
+        "구시군": " ",
+        "units": 0.0,
+        "pre": 96728.0,
+        "total": 0.0,
+        "gap": -96728.0
+      }
+    ],
+    "sigungu_total_sum_plus_sejong": 32545034.0,
+    "national_row": 32545034.0,
+    "national_gap_vs_sigungu": 0.0,
+    "bottom_up_sum": 32547193.0,
+    "bottom_up_gap_vs_national": 2159.0
+  },
+  "k2021_structure": {
+    "20": {
+      "pages": 17377,
+      "districts": 212,
+      "regions": 14,
+      "candidate_value_columns": 12,
+      "unclassified_columns": [
+        "g_unclassified_stack",
+        "d_unclassified_stack"
+      ],
+      "has_candidate_level_unclassified": false,
+      "status_counts": {
+        "ok": 14209,
+        "failed": 2345,
+        "ok_reread": 823
+      },
+      "constraint_pass": 15278,
+      "nec_matched": 10009,
+      "nec_agree_among_matched": 0.921570586472175
+    },
+    "21": {
+      "pages": 18965,
+      "districts": 251,
+      "regions": 17,
+      "candidate_value_columns": 15,
+      "unclassified_columns": [],
+      "has_candidate_level_unclassified": false,
+      "status_counts": {
+        "ok": 15890,
+        "failed": 2226,
+        "ok_reread": 849
+      },
+      "constraint_pass": 16863,
+      "nec_matched": 11105,
+      "nec_agree_among_matched": 0.9428185502026114
+    }
+  }
+}
