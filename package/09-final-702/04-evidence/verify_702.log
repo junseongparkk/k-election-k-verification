@@ -1,0 +1,81 @@
+== A. deliverables
+PASS A1 English technical report exists
+PASS A2 English appendix PDF exists
+PASS A3 English appendix Markdown exists
+PASS A4 Korean appendix (unchanged, as produced) exists
+PASS A5 demo video exists
+PASS A6 narration script exists
+PASS A7 package README exists
+PASS A8 entry-form values ready for the final submission
+PASS A9 appendix figures 4 files
+PASS A10 report is 6 pages (interpretation added without growing the report)
+PASS A11 English appendix is 8–11 pages
+PASS A12 Korean appendix is 7 pages
+PASS A13 video length equals the timed narration (±0.05 s)
+PASS A14 video is under three minutes
+PASS A15 video is 1920x1080 H.264 + AAC at 60 fps
+== B. language
+PASS B1 English report contains no Hangul
+PASS B2 English appendix contains no Hangul
+PASS B3 English appendix Markdown contains no Hangul
+PASS B4 Korean appendix is Korean as produced (sanity: Hangul present)
+== C. affiliation (English form everywhere)
+PASS C1 English report carries the English byline
+PASS C2 English appendix carries the English byline
+PASS C3 video metadata artist is the English byline
+PASS C4 video title/comment carry no Korean affiliation
+PASS C5 narration script carries the English byline
+PASS C6 narration script has no Korean affiliation
+PASS C7 package README uses the English byline and not the Korean university name
+PASS C7b email and LinkedIn URL are on the report cover
+PASS C7c email and LinkedIn URL are on the appendix cover
+PASS C7d README carries the email and the LinkedIn URL
+PASS C7e video metadata carries the email and the LinkedIn URL
+PASS C7f narration script carries the LinkedIn URL
+PASS C8 entry-form values carry the English affiliation (and not the Korean university name)
+PASS C9 Korean appendix does not use the Korean university name
+PASS C10 no text file in the package quotes the Korean university name
+== D. numbers re-derived from the primary results
+PASS D1 every headline figure of the appendix is in the rendered PDF
+PASS D2 checks in the JSON are 40 and all pass
+PASS D3 ten check kinds are present for each of the four elections
+PASS D4 district totals in the JSON sum to 1,004
+PASS D5 Table 4 covers 17 provinces
+PASS D6 early-voting rates are monotone with the reported rise-then-fall
+PASS D7 the signed channels really reverse in 2022 and 2025
+PASS D8 the K linkage numbers match results_651.json
+== E. demo video (60 fps motion, glass subtitles, mixed audio)
+PASS E1 script has 22 cues in 7 slides
+PASS E2 one poster still per cue
+PASS E3 timing file is 60 fps and matches the video length
+PASS E4 frame count matches 60 fps x duration
+PASS E5 poster frames re-render identically from the script (motion + subtitles)
+PASS E6 the closing Korean subtitle uses the English byline
+PASS E7 dual subtitles kept: every cue has an English and a Korean line
+PASS E8 Korean subtitle lines still render (Hangul present in the closing cue)
+PASS E9 no cue's Korean subtitle names the Korean university
+PASS E10 motion easing is cubic-bezier(0.22, 1, 0.36, 1): fast start, long settle
+PASS E11 subtitle glass is translucent: fill alpha 0.42–0.50
+PASS E12 glass border is the 0.18 white highlight
+PASS E13 backdrop is really blurred (Gaussian radius >= 10 px)
+PASS E14 narration audio is the re-synthesised Kore take (22 cue files)
+PASS E15 mixed track exists (narration + BGM) and matches the video length
+PASS E16 final integrated loudness is −14.0 LUFS (−14.25 to −13.75)
+PASS E17 the delivered video's true peak stays at or below −1.45 dBTP
+PASS E18 the muxed video carries the same mix (−14.3 to −13.7 LUFS)
+PASS E19 BGM sits at −26 to −28 dBFS under narration
+PASS E20 BGM lifts in the gaps and at the head/tail
+PASS E21 the instrumental BGM file is present and long enough to cover the cut
+== F. interpretation (the So what layer)
+PASS F1 the report states a So what line after each result (>= 6)
+PASS F2 the appendix states a So what line after each section (>= 7)
+PASS F3 the appendix Markdown carries the same So what boxes (>= 7)
+PASS F4 every slide with bullets carries its own So what line on screen
+PASS F5 the narration itself interprets, not only reports (>= 8 cues with a So-what clause)
+PASS F6 the narration covers all seven slides once
+PASS F7 the 2022 invalid ballots really exceed the 1st-2nd margin (re-derived)
+PASS F8 report states that arithmetic with the exact figures
+PASS F9 appendix states it too
+PASS F10 no So what line contradicts the JSON: 88.3% weighting is the decomposition share
+
+PASS 73 / FAIL 0
