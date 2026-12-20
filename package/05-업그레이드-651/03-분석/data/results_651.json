@@ -1,0 +1,1115 @@
+{
+  "meta": {
+    "built_at_kst": "2026-12-17T10:56:21+09:00",
+    "seed": 20261217,
+    "v1_results_sha256": "dd4709ee59ac0a0f2df1274770fd58f23d9b2570d00bcae0b3f764db2a0e9c68",
+    "tables": [
+      "t1_NEC공식_행단위대조.csv",
+      "t2_MOIS_주민등록_대조.csv",
+      "t3_18대_집계_v2.csv",
+      "t4_18대_집계분해.csv",
+      "t5_회귀_강건성.csv",
+      "t6_시도별_18대.csv",
+      "t7_분산_보정_18대.csv",
+      "t8_분산_보정_19대.csv",
+      "t9_집계_비교_v2.csv"
+    ]
+  },
+  "nec_official": {
+    "elections": {
+      "18": {
+        "nec_file": "nec_18_개표결과.xlsx",
+        "nec_sha256": "2e115c6b130afa1b8ae495e59b9b526038016788f12ce09827aacb38ebbfa269",
+        "nec_bytes": 1711159,
+        "archive_file": "k18_results.csv",
+        "archive_sha256": "e8d164417bca2f17ea1d335df3718754e92281847af7e9dc95c2a3be9ef33e84",
+        "rows_compared": 17871,
+        "fields_per_row": 15,
+        "numeric_cells_compared": 196581,
+        "mismatches": 0,
+        "examples": [],
+        "nec_national_row": {
+          "electors": 40507842,
+          "ballots": 30721459,
+          "top1": 15773128,
+          "top2": 14692632,
+          "invalid": 126838
+        }
+      },
+      "19": {
+        "nec_file": "nec_19_개표결과.xlsx",
+        "nec_sha256": "9f8f4c9fbd5a3d4909226b3fe13dc24e74f4df4336bf660f6dac1745fcc02a60",
+        "nec_bytes": 2917944,
+        "archive_file": "k19_results.csv",
+        "archive_sha256": "8ed6558f1198d9892d9db467a8faf58f6fbc7afdce6c50244384f59f4efaed5a",
+        "rows_compared": 22214,
+        "fields_per_row": 22,
+        "numeric_cells_compared": 399852,
+        "mismatches": 0,
+        "examples": [],
+        "nec_national_row": {
+          "electors": 42479710,
+          "ballots": 32807908,
+          "top1": 13423800,
+          "top2": 7852849,
+          "invalid": 135733
+        }
+      },
+      "20": {
+        "nec_file": "nec_20_개표결과.xlsx",
+        "nec_sha256": "972e67ac119961ed8ebb6c4e51758de52dcd9e492e4e67f9419a78b547efc39a",
+        "nec_bytes": 2805137,
+        "archive_file": "k20_results.csv",
+        "archive_sha256": "720b6f4ff0e49dc786f030c2f263d68b6aac2eb5307cfb365164cb6f403c21e0",
+        "rows_compared": 22752,
+        "fields_per_row": 21,
+        "numeric_cells_compared": 386784,
+        "mismatches": 0,
+        "examples": [],
+        "nec_national_row": {
+          "electors": 44197692,
+          "ballots": 34067853,
+          "top1": 16147738,
+          "top2": 16394815,
+          "invalid": 307542
+        }
+      },
+      "21": {
+        "nec_file": "nec_21_개표결과.xlsx",
+        "nec_sha256": "c179b9545c0aed310e77e1113c693d5169eee01c06f8b5dfa89598ebd16606d0",
+        "nec_bytes": 5610356,
+        "archive_file": "k21_results.csv",
+        "archive_sha256": "d57828bbb2f24233b7e337c657e67ee999322ded18187ca0b4685a608490cb7e",
+        "rows_compared": 22686,
+        "fields_per_row": 14,
+        "numeric_cells_compared": 226860,
+        "mismatches": 0,
+        "examples": [],
+        "nec_national_row": {
+          "electors": 44391871,
+          "ballots": 35236497,
+          "top1": 17287513,
+          "top2": 14395639,
+          "invalid": 255881
+        }
+      }
+    },
+    "total_rows_compared": 85523,
+    "total_mismatches": 0,
+    "numeric_fields_compared": 1210077
+  },
+  "v1_reproduced": {
+    "k18_districts": 251,
+    "k18_max_abs_diff": 2.220446049250313e-16,
+    "k18_sorter_total": 29484122,
+    "k18_hand_total": 1237337,
+    "k18_sorter_share": 0.9597240157116236,
+    "k18_classified": 28429779,
+    "k18_unclassified": 1054343,
+    "k18_u_park": 559138,
+    "k18_u_moon": 374615,
+    "k18_c_park": 14646362,
+    "k18_c_moon": 13679305,
+    "k18_total_ballots": 30721459,
+    "k19_units": 13949,
+    "k19_national_row_ballots": 32545034.0,
+    "k19_nec_national_ballots": 32807908,
+    "k19_gap_vs_nec": -262874,
+    "k19_coverage": 0.9919874805793774,
+    "k19_naive_sum": 227512699.0,
+    "k19_naive_ratio": 6.990703988817464,
+    "k19_units_sum": 21407312.0,
+    "k19_units_share": 0.6577750694622104,
+    "k19_bottom_up": 32547193.0,
+    "k19_bottom_up_gap": 2159.0,
+    "k19_median_u_moon": 17.0,
+    "k19_share_u_moon_lt_30": 0.8168327478672306,
+    "k2021_digitization": {
+      "20": {
+        "pages": 17377,
+        "districts": 212,
+        "candidate_value_columns": 12,
+        "candidate_unclassified_columns": 0,
+        "unclassified_columns": [
+          "g_unclassified_stack",
+          "d_unclassified_stack"
+        ]
+      },
+      "21": {
+        "pages": 18965,
+        "districts": 251,
+        "candidate_value_columns": 15,
+        "candidate_unclassified_columns": 0,
+        "unclassified_columns": []
+      }
+    }
+  },
+  "mois_official": {
+    "files": {
+      "18": {
+        "file": "mois_2012-11.xlsx",
+        "month": "2012-11",
+        "sha256": "71a023d8af1c2deae465ac939d546611ce32597e2948da7dbf4ce573606300bc",
+        "bytes": 21126,
+        "resident_population": 50930805,
+        "leaf_districts": 251,
+        "official_electors": 40507842,
+        "electors_share_of_population": 0.7953505152726331,
+        "district": {
+          "matched": 251,
+          "n": 251,
+          "electors_lt_population": 251,
+          "ratio_min": 0.7096223147844808,
+          "ratio_median": 0.8124576742496756,
+          "ratio_max": 0.9067589407815673,
+          "ratio_min_where": {
+            "sido": "광주",
+            "sigungu": "광산구"
+          },
+          "ratio_max_where": {
+            "sido": "경북",
+            "sigungu": "군위군"
+          },
+          "electors_sum": 40507842,
+          "population_sum": 50930805,
+          "pearson_r": 0.9980655683672297,
+          "spearman_rho": 0.9989618668184405,
+          "sum_ratio": 0.7953505152726331
+        }
+      },
+      "19": {
+        "file": "mois_2017-04.xlsx",
+        "month": "2017-04",
+        "sha256": "dd185b01069eb320c39561c45e3bf9dedc75914d7680d7c9361a27e41fcdbdf3",
+        "bytes": 21024,
+        "resident_population": 51722903,
+        "leaf_districts": 250,
+        "official_electors": 42479710,
+        "electors_share_of_population": 0.8212940020013958,
+        "district": {
+          "matched": 250,
+          "n": 250,
+          "electors_lt_population": 250,
+          "ratio_min": 0.7432792333431972,
+          "ratio_median": 0.8376207144824023,
+          "ratio_max": 0.9261083743842364,
+          "ratio_min_where": {
+            "시도": "충청남도",
+            "구시군": "계룡시"
+          },
+          "ratio_max_where": {
+            "시도": "경상북도",
+            "구시군": "군위군"
+          },
+          "electors_sum": 42479710,
+          "population_sum": 51722903,
+          "pearson_r": 0.9984255334824648,
+          "spearman_rho": 0.9989779674512672,
+          "sum_ratio": 0.8212940020013958
+        }
+      },
+      "20": {
+        "file": "mois_2022-02.xlsx",
+        "month": "2022-02",
+        "sha256": "148ac6daf6d4af1cb5c755068fbf32cc24040caad8c7925a0081aed37f2cb947",
+        "bytes": 21628,
+        "resident_population": 51625561,
+        "leaf_districts": 262,
+        "official_electors": 44197692,
+        "electors_share_of_population": 0.8561203238062634
+      },
+      "21": {
+        "file": "mois_2025-05.xlsx",
+        "month": "2025-05",
+        "sha256": "32efe6f128fc886509f479ca2ff9eb3645e15761ef5fbbf02aaf44172060c82a",
+        "bytes": 21799,
+        "resident_population": 51169148,
+        "leaf_districts": 263,
+        "official_electors": 44391871,
+        "electors_share_of_population": 0.8675514980237701
+      }
+    },
+    "elections": {
+      "18": {
+        "file": "mois_2012-11.xlsx",
+        "month": "2012-11",
+        "sha256": "71a023d8af1c2deae465ac939d546611ce32597e2948da7dbf4ce573606300bc",
+        "bytes": 21126,
+        "resident_population": 50930805,
+        "leaf_districts": 251,
+        "official_electors": 40507842,
+        "electors_share_of_population": 0.7953505152726331,
+        "district": {
+          "matched": 251,
+          "n": 251,
+          "electors_lt_population": 251,
+          "ratio_min": 0.7096223147844808,
+          "ratio_median": 0.8124576742496756,
+          "ratio_max": 0.9067589407815673,
+          "ratio_min_where": {
+            "sido": "광주",
+            "sigungu": "광산구"
+          },
+          "ratio_max_where": {
+            "sido": "경북",
+            "sigungu": "군위군"
+          },
+          "electors_sum": 40507842,
+          "population_sum": 50930805,
+          "pearson_r": 0.9980655683672297,
+          "spearman_rho": 0.9989618668184405,
+          "sum_ratio": 0.7953505152726331
+        }
+      },
+      "19": {
+        "file": "mois_2017-04.xlsx",
+        "month": "2017-04",
+        "sha256": "dd185b01069eb320c39561c45e3bf9dedc75914d7680d7c9361a27e41fcdbdf3",
+        "bytes": 21024,
+        "resident_population": 51722903,
+        "leaf_districts": 250,
+        "official_electors": 42479710,
+        "electors_share_of_population": 0.8212940020013958,
+        "district": {
+          "matched": 250,
+          "n": 250,
+          "electors_lt_population": 250,
+          "ratio_min": 0.7432792333431972,
+          "ratio_median": 0.8376207144824023,
+          "ratio_max": 0.9261083743842364,
+          "ratio_min_where": {
+            "시도": "충청남도",
+            "구시군": "계룡시"
+          },
+          "ratio_max_where": {
+            "시도": "경상북도",
+            "구시군": "군위군"
+          },
+          "electors_sum": 42479710,
+          "population_sum": 51722903,
+          "pearson_r": 0.9984255334824648,
+          "spearman_rho": 0.9989779674512672,
+          "sum_ratio": 0.8212940020013958
+        }
+      },
+      "20": {
+        "file": "mois_2022-02.xlsx",
+        "month": "2022-02",
+        "sha256": "148ac6daf6d4af1cb5c755068fbf32cc24040caad8c7925a0081aed37f2cb947",
+        "bytes": 21628,
+        "resident_population": 51625561,
+        "leaf_districts": 262,
+        "official_electors": 44197692,
+        "electors_share_of_population": 0.8561203238062634
+      },
+      "21": {
+        "file": "mois_2025-05.xlsx",
+        "month": "2025-05",
+        "sha256": "32efe6f128fc886509f479ca2ff9eb3645e15761ef5fbbf02aaf44172060c82a",
+        "bytes": 21799,
+        "resident_population": 51169148,
+        "leaf_districts": 263,
+        "official_electors": 44391871,
+        "electors_share_of_population": 0.8675514980237701
+      }
+    }
+  },
+  "audit": {
+    "k19_dropped_breakdown": {
+      "dropped_total": 616,
+      "valid_used": 13333,
+      "zero_cell_union": 588,
+      "missing_count_union": 28,
+      "zero_u_hong": 512,
+      "zero_u_moon": 81,
+      "zero_c_hong": 15,
+      "zero_c_moon": 0,
+      "both_u_zero": 6,
+      "uh_zero_and_ch_zero": 14,
+      "inf_k": 493,
+      "zero_k": 76,
+      "nan_k": 47,
+      "note": "v1은 616을 '0셀'이라 적었으나 실제로는 0셀 588단위 + 결측 28단위다."
+    },
+    "k19_share_lt_1": {
+      "valid_share": 0.8614715367884197,
+      "valid_count": 11486,
+      "valid_n": 13333,
+      "valid_eq_1": 8,
+      "valid_gt_1": 1839,
+      "all_share": 0.8288766219800703,
+      "all_count": 11562,
+      "all_n": 13949,
+      "all_zero_k": 76,
+      "note": "v1의 '86.7%(11,562/13,333)'는 분자에 0셀 K=0인 76단위가 포함된 값이다. 올바른 유효 13,333 기준 K<1은 11,486=86.15%(K=1 8, K>1 1,839); 전체 13,949 기준 K<1은 11,562=82.88%."
+    },
+    "v1_dispersion_vs_corrected": {
+      "18_v1_range": [
+        1.497,
+        4.92
+      ],
+      "18_corrected_range": [
+        1.41,
+        4.136
+      ],
+      "19_v1_first3": [
+        1.147,
+        1.202,
+        1.151
+      ],
+      "19_corrected_first3": [
+        0.986,
+        1.126,
+        1.041
+      ],
+      "19_corrected_range": [
+        0.88,
+        1.126
+      ],
+      "note": "v1은 관측 SD를 예측 SE의 중앙값으로 나눴다(부적절). 기대분산의 제곱근(√mean σ²)과 비교해야 한다."
+    }
+  },
+  "k18_v2": {
+    "aggregation": {
+      "n": 251,
+      "mean": 1.4809848446720222,
+      "median": 1.4666856600960156,
+      "pooled": 1.394017143056438,
+      "fe_invvar_v1": 1.428724579501006,
+      "wmean_by_u_moon": 1.4041963952655279,
+      "wmean_by_total": 1.4561355003371834,
+      "wmean_by_electors": 1.456604686492398,
+      "mean_minus_pooled": 0.08696770161558409,
+      "relative_gap": 0.062386393200950074
+    },
+    "bootstrap": {
+      "reps": 5000,
+      "mean_ci95": [
+        1.4562693864431235,
+        1.5068268890732899
+      ],
+      "pooled_ci95": [
+        1.3343948563129382,
+        1.4554680052585687
+      ],
+      "median_ci95": [
+        1.4431552588916712,
+        1.4973714371381812
+      ],
+      "mean_minus_pooled_ci95": [
+        0.03374282304002528,
+        0.1410399345713811
+      ],
+      "mean_minus_pooled_share_le_0": 0.0002
+    },
+    "random_effects": {
+      "k": 251,
+      "fe_log": 0.3567821438433215,
+      "fe_k": 1.428724579501006,
+      "q": 3393.664807529986,
+      "df": 250,
+      "i2": 0.9263333257175868,
+      "tau2": 0.017749429993103565,
+      "tau": 0.13322698672980474,
+      "re_log": 0.3829964380202659,
+      "re_k": 1.4666728058002834,
+      "re_se_log": 0.009018392624069782,
+      "re_ci95_k": [
+        1.4409756061799102,
+        1.4928282686039451
+      ],
+      "hksj_ci95_k": [
+        1.441965223941236,
+        1.4918037436398952
+      ],
+      "prediction_interval_k": [
+        1.1289341582241208,
+        1.9054513530336672
+      ]
+    },
+    "decomposition": {
+      "mean": 1.4809848446720222,
+      "wmean_u_moon": 1.4041963952655279,
+      "pooled": 1.394017143056438,
+      "total_gap": 0.08696770161558409,
+      "weighting_part": 0.07678844940649432,
+      "ratio_part": 0.010179252209089773,
+      "weighting_share": 0.8829536480786366,
+      "weighting_ci95": [
+        0.05652374803542769,
+        0.09773354095331496
+      ],
+      "ratio_ci95": [
+        -0.03916877826327275,
+        0.06062485614006585
+      ]
+    },
+    "percentile_of_1_5": 0.5657370517928287,
+    "sign_test_k_gt_1": {
+      "k": 249,
+      "n": 251,
+      "p": 1.7480710585086208e-71
+    },
+    "correlations": {
+      "spearman_k_u_moon": [
+        -0.479211258332325,
+        8.135452096805449e-16
+      ],
+      "spearman_k_park_share": [
+        0.49543540125213437,
+        5.956112523525132e-17
+      ],
+      "spearman_u_moon_park_share": [
+        -0.730030366287531,
+        4.731034148593318e-43
+      ],
+      "pearson_logk_log_u_moon": [
+        -0.4179612254182676,
+        4.933669985233593e-12
+      ],
+      "spearman_k_total": [
+        -0.10512312654145324,
+        0.09656136318114467
+      ]
+    },
+    "dispersion_by_size_v2": [
+      {
+        "decile": 1,
+        "n": 26,
+        "median_u": 156.5,
+        "obs_sd_logk": 0.13270569945314786,
+        "sqrt_mean_pred_var": 0.09409883100434016,
+        "median_pred_se_v1": 0.0886414330450887,
+        "ratio_corrected": 1.4102800006838239,
+        "ratio_v1_median_se": 1.4971068821241333,
+        "var_ratio": 1.988889680328766,
+        "var_ratio_ci95": [
+          1.2232856404104433,
+          3.7898859056220564
+        ],
+        "chi2": 49.72224200821915,
+        "df": 25,
+        "p": 0.0023056221283953462
+      },
+      {
+        "decile": 2,
+        "n": 25,
+        "median_u": 322.0,
+        "obs_sd_logk": 0.09878720164661141,
+        "sqrt_mean_pred_var": 0.06504988948539944,
+        "median_pred_se_v1": 0.06403056813815414,
+        "ratio_corrected": 1.518637501586907,
+        "ratio_v1_median_se": 1.542813136273684,
+        "var_ratio": 2.3062598612261223,
+        "var_ratio_ci95": [
+          1.406110363822805,
+          4.463314748946992
+        ],
+        "chi2": 55.350236669426934,
+        "df": 24,
+        "p": 0.0002807477648887291
+      },
+      {
+        "decile": 3,
+        "n": 25,
+        "median_u": 480.0,
+        "obs_sd_logk": 0.13818145479927246,
+        "sqrt_mean_pred_var": 0.05693965848162704,
+        "median_pred_se_v1": 0.053673561488768895,
+        "ratio_corrected": 2.4268051211417094,
+        "ratio_v1_median_se": 2.574478960711163,
+        "var_ratio": 5.889383095999625,
+        "var_ratio_ci95": [
+          3.5907153166188537,
+          11.397748743109627
+        ],
+        "chi2": 141.345194303991,
+        "df": 24,
+        "p": 1.3184793830040116e-18
+      },
+      {
+        "decile": 4,
+        "n": 25,
+        "median_u": 711.0,
+        "obs_sd_logk": 0.17280320542239685,
+        "sqrt_mean_pred_var": 0.05819546452937004,
+        "median_pred_se_v1": 0.04371903313136846,
+        "ratio_corrected": 2.9693586402285126,
+        "ratio_v1_median_se": 3.952585248240779,
+        "var_ratio": 8.817090734299718,
+        "var_ratio_ci95": [
+          5.375718005027227,
+          17.063754080288913
+        ],
+        "chi2": 211.61017762319324,
+        "df": 24,
+        "p": 5.821111784018438e-32
+      },
+      {
+        "decile": 5,
+        "n": 25,
+        "median_u": 1001.0,
+        "obs_sd_logk": 0.1038694858491441,
+        "sqrt_mean_pred_var": 0.04697498112622459,
+        "median_pred_se_v1": 0.0389224371385708,
+        "ratio_corrected": 2.2111661007386156,
+        "ratio_v1_median_se": 2.6686274931693066,
+        "var_ratio": 4.8892555250556144,
+        "var_ratio_ci95": [
+          2.9809445937734034,
+          9.46219750134726
+        ],
+        "chi2": 117.34213260133475,
+        "df": 24,
+        "p": 2.878454561248363e-14
+      },
+      {
+        "decile": 6,
+        "n": 25,
+        "median_u": 1323.0,
+        "obs_sd_logk": 0.11249238263310897,
+        "sqrt_mean_pred_var": 0.045867537762318326,
+        "median_pred_se_v1": 0.03599669679253468,
+        "ratio_corrected": 2.4525489730021026,
+        "ratio_v1_median_se": 3.1250751501298493,
+        "var_ratio": 6.0149964649736685,
+        "var_ratio_ci95": [
+          3.6673009013218705,
+          11.640848842900073
+        ],
+        "chi2": 144.35991515936806,
+        "df": 24,
+        "p": 3.6698563118754784e-19
+      },
+      {
+        "decile": 7,
+        "n": 25,
+        "median_u": 1770.0,
+        "obs_sd_logk": 0.11635716913122662,
+        "sqrt_mean_pred_var": 0.04992841880125071,
+        "median_pred_se_v1": 0.032445617116130525,
+        "ratio_corrected": 2.330479753312594,
+        "ratio_v1_median_se": 3.5862214830051418,
+        "var_ratio": 5.431135880599928,
+        "var_ratio_ci95": [
+          3.3113252229006687,
+          10.510900912323564
+        ],
+        "chi2": 130.34726113439828,
+        "df": 24,
+        "p": 1.3421888385144124e-16
+      },
+      {
+        "decile": 8,
+        "n": 25,
+        "median_u": 2216.0,
+        "obs_sd_logk": 0.08898718724010383,
+        "sqrt_mean_pred_var": 0.03271202236336371,
+        "median_pred_se_v1": 0.02826956493792201,
+        "ratio_corrected": 2.720320567516067,
+        "ratio_v1_median_se": 3.147808869203098,
+        "var_ratio": 7.400143990050936,
+        "var_ratio_ci95": [
+          4.511815573401875,
+          14.321530877949648
+        ],
+        "chi2": 177.60345576122248,
+        "df": 24,
+        "p": 2.099158390243053e-25
+      },
+      {
+        "decile": 9,
+        "n": 25,
+        "median_u": 2690.0,
+        "obs_sd_logk": 0.12706118308890704,
+        "sqrt_mean_pred_var": 0.030719118885713628,
+        "median_pred_se_v1": 0.025828062279336976,
+        "ratio_corrected": 4.136224855980446,
+        "ratio_v1_median_se": 4.919501188850656,
+        "var_ratio": 17.108356059230456,
+        "var_ratio_ci95": [
+          10.430843968322431,
+          33.10987595682438
+        ],
+        "chi2": 410.60054542153097,
+        "df": 24,
+        "p": 4.990504440735052e-72
+      },
+      {
+        "decile": 10,
+        "n": 25,
+        "median_u": 3713.0,
+        "obs_sd_logk": 0.11522333201554978,
+        "sqrt_mean_pred_var": 0.03634128160959776,
+        "median_pred_se_v1": 0.032855531930456844,
+        "ratio_corrected": 3.170590769289744,
+        "ratio_v1_median_se": 3.5069690017326605,
+        "var_ratio": 10.052645826305334,
+        "var_ratio_ci95": [
+          6.129027226226387,
+          19.454929228415256
+        ],
+        "chi2": 241.26349983132798,
+        "df": 24,
+        "p": 8.838011827396703e-38
+      }
+    ],
+    "leave_one_out": {
+      "min": 0.07892258626585713,
+      "max": 0.09297274105879838,
+      "argmin": {
+        "sido": "대구",
+        "sigungu": "달서구"
+      },
+      "argmax": {
+        "sido": "전북",
+        "sigungu": "전주시완산구"
+      },
+      "jackknife_se": 0.02718982793562822
+    },
+    "regression": {
+      "ols_logk_on_share": {
+        "slope": 0.2953294048955609,
+        "se": 0.03630216997521262,
+        "p": 1.9576443490247628e-14,
+        "n": 251
+      },
+      "hc3_share_only": {
+        "slope": 0.29532940489555987,
+        "se": 0.03364171777272228,
+        "p": 2.701823354961871e-16
+      },
+      "hc3_share_plus_log_total": {
+        "share": {
+          "coef": 0.2944428387647647,
+          "se": 0.0340655604147026,
+          "p": 6.853310851921586e-16
+        },
+        "log_total": {
+          "coef": -0.004189962823194143,
+          "se": 0.009369640705028675,
+          "p": 0.6551317922366967
+        }
+      },
+      "province_fe_share_only": {
+        "slope": -0.03564983951795169,
+        "se": 0.20413548615260912,
+        "p": 0.8615053308770708,
+        "df": 233
+      },
+      "province_fe_share_plus_log_total": {
+        "share": {
+          "coef": 0.038984222567336684,
+          "se": 0.250222708050815,
+          "p": 0.8763183987574382
+        },
+        "log_total": {
+          "coef": 0.009292220791593994,
+          "se": 0.013660391900003305,
+          "p": 0.4969902321998847
+        }
+      },
+      "province_between": {
+        "n_provinces": 17,
+        "pearson_r": 0.6761826792799907,
+        "p": 0.002881508897127313,
+        "spearman_rho": 0.6740196078431374,
+        "spearman_p": 0.003007537803846001
+      },
+      "province_table": [
+        {
+          "sido": "광주",
+          "n": 5,
+          "mean_k": 1.3403096022871366,
+          "pooled_k": 1.356931668358957,
+          "park_share": 0.08141362241648191
+        },
+        {
+          "sido": "전남",
+          "n": 22,
+          "mean_k": 1.310232064507905,
+          "pooled_k": 1.3421392243959605,
+          "park_share": 0.105400358241216
+        },
+        {
+          "sido": "전북",
+          "n": 15,
+          "mean_k": 1.2649230861968725,
+          "pooled_k": 1.3065545898237354,
+          "park_share": 0.1397476266721421
+        },
+        {
+          "sido": "서울",
+          "n": 25,
+          "mean_k": 1.3368735302406112,
+          "pooled_k": 1.3283155100284163,
+          "park_share": 0.4823642128086292
+        },
+        {
+          "sido": "대전",
+          "n": 5,
+          "mean_k": 1.4497186709809173,
+          "pooled_k": 1.4441214036360286,
+          "park_share": 0.5043178360412292
+        },
+        {
+          "sido": "제주",
+          "n": 2,
+          "mean_k": 1.544140121253255,
+          "pooled_k": 1.5895647540863245,
+          "park_share": 0.5141278736998847
+        },
+        {
+          "sido": "경기",
+          "n": 44,
+          "mean_k": 1.469577530954233,
+          "pooled_k": 1.4596337524472378,
+          "park_share": 0.5217021583310568
+        },
+        {
+          "sido": "세종",
+          "n": 1,
+          "mean_k": 1.7036144207923114,
+          "pooled_k": 1.7036144207923114,
+          "park_share": 0.5217479106471556
+        },
+        {
+          "sido": "인천",
+          "n": 10,
+          "mean_k": 1.4508482485070036,
+          "pooled_k": 1.4036042327651226,
+          "park_share": 0.5599240333625441
+        },
+        {
+          "sido": "충남",
+          "n": 16,
+          "mean_k": 1.5423813410664577,
+          "pooled_k": 1.591730271871257,
+          "park_share": 0.5936669237798771
+        },
+        {
+          "sido": "울산",
+          "n": 5,
+          "mean_k": 1.5079208201235699,
+          "pooled_k": 1.5063191616682512,
+          "park_share": 0.5944564111003524
+        },
+        {
+          "sido": "충북",
+          "n": 13,
+          "mean_k": 1.5829782779215278,
+          "pooled_k": 1.6297345269848071,
+          "park_share": 0.5960732963467976
+        },
+        {
+          "sido": "부산",
+          "n": 16,
+          "mean_k": 1.5305950533101522,
+          "pooled_k": 1.4931043465096578,
+          "park_share": 0.6066403946249899
+        },
+        {
+          "sido": "강원",
+          "n": 18,
+          "mean_k": 1.5466794219196494,
+          "pooled_k": 1.4886686880409865,
+          "park_share": 0.64040753710902
+        },
+        {
+          "sido": "경남",
+          "n": 22,
+          "mean_k": 1.7586699376620485,
+          "pooled_k": 1.8259684385193178,
+          "park_share": 0.6752895821013071
+        },
+        {
+          "sido": "대구",
+          "n": 8,
+          "mean_k": 1.4746979216948586,
+          "pooled_k": 1.4155283823880707,
+          "park_share": 0.8088865792589579
+        },
+        {
+          "sido": "경북",
+          "n": 24,
+          "mean_k": 1.540832522814119,
+          "pooled_k": 1.6510358563217293,
+          "park_share": 0.827599581696727
+        }
+      ]
+    }
+  },
+  "k19_v2": {
+    "units": {
+      "n_all": 13949,
+      "n_valid": 13333,
+      "n_dropped": 616,
+      "pooled": 0.6209306709904321,
+      "pooled_all_13949": 0.6270241998637562,
+      "mean": 0.7058981904327493,
+      "median": 0.6323692992213571,
+      "mean_minus_pooled": 0.08496751944231717,
+      "relative_gap": 0.13683897963485592,
+      "relative_gap_vs_all_basis": 0.12579098316481452,
+      "bootstrap_reps": 2000,
+      "mean_minus_pooled_ci95": [
+        0.07720860052109428,
+        0.09271683035257877
+      ],
+      "share_le_0": 0.0,
+      "mean_ci95": [
+        0.6986106210652033,
+        0.7129256453776339
+      ],
+      "pooled_ci95": [
+        0.6142312992634532,
+        0.6275265821347799
+      ]
+    },
+    "sigungu": {
+      "n": 250,
+      "pooled": 0.6270241998637562,
+      "mean": 0.6651255785620481,
+      "median": 0.6366067633254476,
+      "mean_minus_pooled": 0.03810137869829189,
+      "relative_gap": 0.060765403801911866,
+      "mean_ci95": [
+        0.6498833078328211,
+        0.6815554295556588
+      ],
+      "pooled_ci95": [
+        0.6063663939724122,
+        0.6490819478818405
+      ],
+      "mean_minus_pooled_ci95": [
+        0.020974586747355563,
+        0.055552543292340904
+      ],
+      "share_le_0": 0.0
+    },
+    "relative_gap_18_district": 0.062386393200950074,
+    "aligned_regression": {
+      "note": "18대와 같은 규칙(보수 후보/진보 후보)으로 19대 K를 뒤집어(log(1/K_mh)) 홍준표 득표율에 회귀",
+      "slope": 0.2380027250628888,
+      "se": 0.050019678196116905,
+      "p": 3.319481666534739e-06,
+      "t": 4.75818185254469,
+      "n": 250,
+      "spearman_aligned_rho": 0.1251433782940527,
+      "spearman_aligned_p": 0.04809239035715724,
+      "spearman_v1_k_mh_rho": -0.1251433782940527
+    },
+    "within_province": {
+      "slope": -0.7254402081715738,
+      "se": 0.12068168242571463,
+      "p": 6.5149587320356364e-09,
+      "df": 232,
+      "slope_size_control": -0.3450077775743772,
+      "p_size_control": 0.0346015610526962
+    },
+    "interaction_18_vs_19": {
+      "slope_18": 0.2953294048955604,
+      "slope_19": 0.23800272506288833,
+      "diff_19_minus_18": -0.05732667983267209,
+      "se": 0.062243506927581314,
+      "t": -0.9210065862672259,
+      "p": 0.35749382227612997,
+      "n": 501
+    },
+    "zero_cell_sensitivity": {
+      "haldane_add": 0.5,
+      "pooled": 0.6285551570082795,
+      "mean": 0.7335602423270063,
+      "median": 0.638648604537294,
+      "pooled_delta": 0.007624486017847376,
+      "mean_delta": 0.027662051894257078
+    },
+    "sign_test_k_lt_1": {
+      "k": 11486,
+      "n": 13333,
+      "p": 0.0
+    },
+    "dispersion_by_size_v2": [
+      {
+        "decile": 1,
+        "n": 1718,
+        "median_u": 4.0,
+        "obs_sd_logk": 0.661211454112418,
+        "sqrt_mean_pred_var": 0.6709345394157551,
+        "median_pred_se_v1": 0.5762679896390128,
+        "ratio_corrected": 0.9855081461273347,
+        "ratio_v1_median_se": 1.147402711933758,
+        "var_ratio": 0.9712263060833363,
+        "var_ratio_ci95": [
+          0.9093973642219964,
+          1.0396148443936781
+        ],
+        "chi2": 1667.5955675450884,
+        "df": 1717,
+        "p": 0.799516206790405
+      },
+      {
+        "decile": 2,
+        "n": 1305,
+        "median_u": 8.0,
+        "obs_sd_logk": 0.5180401506201431,
+        "sqrt_mean_pred_var": 0.4599635042001933,
+        "median_pred_se_v1": 0.43105656191860875,
+        "ratio_corrected": 1.1262635967628265,
+        "ratio_v1_median_se": 1.2017915892855806,
+        "var_ratio": 1.2684696893931382,
+        "var_ratio_ci95": [
+          1.176469409765534,
+          1.3717564469929235
+        ],
+        "chi2": 1654.084474968652,
+        "df": 1304,
+        "p": 1.1816913764891123e-10
+      },
+      {
+        "decile": 3,
+        "n": 1390,
+        "median_u": 11.0,
+        "obs_sd_logk": 0.4475945764753014,
+        "sqrt_mean_pred_var": 0.430112991486179,
+        "median_pred_se_v1": 0.38882977038400546,
+        "ratio_corrected": 1.0406441687071992,
+        "ratio_v1_median_se": 1.1511324763874438,
+        "var_ratio": 1.0829402858642974,
+        "var_ratio_ci95": [
+          1.0067057923932885,
+          1.168219599703291
+        ],
+        "chi2": 1504.2040570655092,
+        "df": 1389,
+        "p": 0.01615090890966342
+      },
+      {
+        "decile": 4,
+        "n": 976,
+        "median_u": 14.0,
+        "obs_sd_logk": 0.43143545940074435,
+        "sqrt_mean_pred_var": 0.41213598210128916,
+        "median_pred_se_v1": 0.363028808262893,
+        "ratio_corrected": 1.0468279357726937,
+        "ratio_v1_median_se": 1.1884331204049061,
+        "var_ratio": 1.0958487271141186,
+        "var_ratio_ci95": [
+          1.0047247075010561,
+          1.2000231281383276
+        ],
+        "chi2": 1068.4525089362658,
+        "df": 975,
+        "p": 0.01935791627789455
+      },
+      {
+        "decile": 5,
+        "n": 1415,
+        "median_u": 16.0,
+        "obs_sd_logk": 0.40384697419093374,
+        "sqrt_mean_pred_var": 0.40348238586327717,
+        "median_pred_se_v1": 0.344936850922783,
+        "ratio_corrected": 1.000903604074008,
+        "ratio_v1_median_se": 1.1707852411551651,
+        "var_ratio": 1.001808024648339,
+        "var_ratio_ci95": [
+          0.9318776607758676,
+          1.0799573506348008
+        ],
+        "chi2": 1416.5565468527511,
+        "df": 1414,
+        "p": 0.4758467288561097
+      },
+      {
+        "decile": 6,
+        "n": 1316,
+        "median_u": 19.0,
+        "obs_sd_logk": 0.3922744168812441,
+        "sqrt_mean_pred_var": 0.40729223989851926,
+        "median_pred_se_v1": 0.3301280570381667,
+        "ratio_corrected": 0.9631276475559245,
+        "ratio_v1_median_se": 1.1882492521254941,
+        "var_ratio": 0.9276148654866091,
+        "var_ratio_ci95": [
+          0.8606026778415313,
+          1.0028115110394555
+        ],
+        "chi2": 1219.8135481148909,
+        "df": 1315,
+        "p": 0.9706061782504403
+      },
+      {
+        "decile": 7,
+        "n": 1485,
+        "median_u": 22.0,
+        "obs_sd_logk": 0.3904218597384338,
+        "sqrt_mean_pred_var": 0.4155774043164991,
+        "median_pred_se_v1": 0.3147956250456141,
+        "ratio_corrected": 0.9394684496395114,
+        "ratio_v1_median_se": 1.24023915415553,
+        "var_ratio": 0.882600967868067,
+        "var_ratio_ci95": [
+          0.8223855688232493,
+          0.9497151259100077
+        ],
+        "chi2": 1309.7798363162115,
+        "df": 1484,
+        "p": 0.9995499650814017
+      },
+      {
+        "decile": 8,
+        "n": 1080,
+        "median_u": 26.0,
+        "obs_sd_logk": 0.38450124938697944,
+        "sqrt_mean_pred_var": 0.4213138511288747,
+        "median_pred_se_v1": 0.2961792977024059,
+        "ratio_corrected": 0.9126242784488119,
+        "ratio_v1_median_se": 1.2982043389586175,
+        "var_ratio": 0.8328830736142144,
+        "var_ratio_ci95": [
+          0.766839655210931,
+          0.9078866786533002
+        ],
+        "chi2": 898.6808364297375,
+        "df": 1079,
+        "p": 0.9999799760097116
+      },
+      {
+        "decile": 9,
+        "n": 1316,
+        "median_u": 32.0,
+        "obs_sd_logk": 0.38647402561790495,
+        "sqrt_mean_pred_var": 0.4389974456487034,
+        "median_pred_se_v1": 0.28377053726822377,
+        "ratio_corrected": 0.8803559780326626,
+        "ratio_v1_median_se": 1.3619244243548951,
+        "var_ratio": 0.7750266480578459,
+        "var_ratio_ci95": [
+          0.7190376453995679,
+          0.8378538043663474
+        ],
+        "chi2": 1019.1600421960675,
+        "df": 1315,
+        "p": 0.9999999998019536
+      },
+      {
+        "decile": 10,
+        "n": 1332,
+        "median_u": 45.0,
+        "obs_sd_logk": 0.4432200749943861,
+        "sqrt_mean_pred_var": 0.4810377124747444,
+        "median_pred_se_v1": 0.2619731756679372,
+        "ratio_corrected": 0.9213832169502847,
+        "ratio_v1_median_se": 1.6918528924357794,
+        "var_ratio": 0.8489470324776555,
+        "var_ratio_ci95": [
+          0.787967314206043,
+          0.9173268775927238
+        ],
+        "chi2": 1129.9485002277595,
+        "df": 1331,
+        "p": 0.9999792719542991
+      }
+    ]
+  }
+}

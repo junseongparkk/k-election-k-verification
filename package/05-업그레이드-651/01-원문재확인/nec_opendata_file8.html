@@ -1,0 +1,666 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>중앙선거관리위원회 국가선거정보 개방포털 시스템</title>
+<meta name="description" content="중앙선거관리위원회 국가선거정보 개방포털 시스템">
+<link rel="stylesheet" href="/css/icomoon.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+<link rel="stylesheet" href="/css/font-awesome.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+<link rel="stylesheet" href="/css/bootstrap.min.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+<link rel="stylesheet" href="/css/renewal_reset.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+<link rel="stylesheet" href="/css/slick.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+<link rel="stylesheet" href="/css/vis.min.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+<link rel="stylesheet" href="/css/renewal_style.css;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" type="text/css">
+
+<!--[if lt IE 9]>
+<script src="/js/html5shiv.min.js;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1"></script>
+<script src="/js/respond.min.js;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1"></script>
+<![endif]-->
+
+
+</head>
+<body>
+
+<div>
+    <header>
+        
+
+<nav class="navbar navbar-default position-relative-md">
+    <div class="container">
+        <div class="navbar-header mx-unset">
+            <div class="navbar-header-md">
+                <div class="my-3rem">
+                    <a href="/main.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="logo" title="중앙선거관리위원회 개방포털시스템 홈으로 이동">
+                        <img class="header-nec-logo"
+                             src="/image/renewal/header_nec_logo.svg;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1"
+                             alt="중앙선거관리위원회 개방포털시스템 로고"/>
+                    </a>
+                </div>
+                <div class="hidden-xs hidden-sm header-divider"></div>
+                <button type="button" class="visible-xs visible-sm navbar-toggle collapsed" data-toggle="collapse"
+                        data-target="#main-navbar">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+        </div>
+        <div class="collapse navbar-collapse" id="main-navbar">
+            <ul class="nav navbar-nav text-title-md">
+                <li class="dropdown">
+                    <a href="/open-data/default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true"
+                       aria-expanded="false">
+                        공공데이터 개방&nbsp;&nbsp;<i class="fa fa-angle-down" aria-hidden="true"></i>
+                    </a>
+                    <ul class="dropdown-menu full-with-dropdown-menu">
+                        <div class="container sm-w-auto">
+                            <div class="d-flex-md">
+                                <div class="one-depth-menu">
+                                    <div class="text-head-line-md color-on-surface">
+                                        공공데이터 개방
+                                    </div>
+                                </div>
+                                <div class="two-depth-menu text-title-sm color-on-surface">
+                                    <a href="/open-data/info.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>공공데이터 개방 안내</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <a href="/open-data/data-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>공공데이터 제공 목록</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <a href="/open-data/report.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>공공데이터 오류 신고</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="/open-data/api-default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true"
+                       aria-expanded="false">
+                        OpenAPI&nbsp;&nbsp;<i class="fa fa-angle-down" aria-hidden="true"></i>
+                    </a>
+                    <ul class="dropdown-menu full-with-dropdown-menu">
+                        <div class="container sm-w-auto">
+                            <div class="d-flex-md">
+                                <div class="one-depth-menu">
+                                    <div class="text-head-line-md color-on-surface">
+                                        OpenAPI
+                                    </div>
+                                </div>
+                                <div class="two-depth-menu text-title-sm color-on-surface">
+                                    <a href="/open-data/api-info.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>OpenAPI 소개</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <a href="/open-data/data-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1?openDataType=API">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>OpenAPI 목록</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <a href="/open-data/api-manual.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>OpenAPI 활용절차</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="/lod/default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true"
+                       aria-expanded="false">
+                        LOD&nbsp;&nbsp;<i class="fa fa-angle-down" aria-hidden="true"></i>
+                    </a>
+                    <ul class="dropdown-menu full-with-dropdown-menu">
+                        <div class="container sm-w-auto">
+                            <div class="d-flex-md">
+                                <div class="one-depth-menu">
+                                    <div class="text-head-line-md color-on-surface">
+                                        LOD
+                                    </div>
+                                </div>
+                                <div id="lod-menu-group" class="two-depth-menu text-title-sm color-on-surface">
+                                    <a href="/lod/info.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="third-depth-menu-checker">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>LOD 소개</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <a href="/lod/manual.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="third-depth-menu-checker">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>LOD 활용방법</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <div class="panel third-depth-menu-checker">
+                                        <div data-toggle="collapse" data-target="#lod-data-sub" aria-expanded="false"
+                                             data-parent="#lod-menu-group" data-href="/lod/search/default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="dropdown-toggle">
+                                            <li class="third-depth-menu">
+                                                    <div class="d-flex justify-content-between">
+                                                        <div>LOD 데이터 검색</div>
+                                                        <i class="fa fa-angle-right fa-lg" aria-hidden="true"></i>
+                                                    </div>
+                                            </li>
+                                        </div>
+                                        <div id="lod-data-sub" class="collapse third-depth-menu-collapse">
+                                            <div class="text-title-md color-primary-fixed-variant mb-1-rem">LOD 데이터 검색</div>
+                                            <ul class="text-title-sm color-on-surface">
+                                                <a href="/lod/search/election-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                                    <li><i class="fa fa-circle fa-lg basic-dot hidden-xs hidden-sm" aria-hidden="true"></i>선거 데이터</li>
+                                                </a>
+                                                <a href="/lod/search/candidate-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                                    <li><i class="fa fa-circle fa-lg basic-dot hidden-xs hidden-sm" aria-hidden="true"></i>후보자 데이터</li>
+                                                </a>
+                                                <a href="/lod/search/pledge-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                                    <li><i class="fa fa-circle fa-lg basic-dot hidden-xs hidden-sm" aria-hidden="true"></i>공약 데이터</li>
+                                                </a>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <a href="/lod/browser/list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="third-depth-menu-checker">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>LOD 브라우징</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <div class="panel third-depth-menu-checker">
+                                        <div data-toggle="collapse" data-target="#sparql-sub" aria-expanded="false"
+                                             data-parent="#lod-menu-group" class="dropdown-toggle" data-href="/lod/sparql/default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                            <li class="third-depth-menu">
+                                                    <div class="d-flex justify-content-between">
+                                                        <div>SPARQL</div>
+                                                        <i class="fa fa-angle-right fa-lg" aria-hidden="true"></i>
+                                                    </div>
+                                            </li>
+                                        </div>
+                                        <div id="sparql-sub" class="collapse third-depth-menu-collapse">
+                                            <div class="text-title-md color-primary-fixed-variant mb-1-rem">SPARQL</div>
+                                            <ul class="text-title-sm color-on-surface">
+                                                <a href="/lod/sparql/query.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                                    <li><i class="fa fa-circle fa-lg basic-dot hidden-xs hidden-sm" aria-hidden="true"></i>SPARQL 조회</li>
+                                                </a>
+                                                <a href="/lod/sparql/example.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                                    <li><i class="fa fa-circle fa-lg basic-dot hidden-xs hidden-sm" aria-hidden="true"></i>예제 SPARQL</li>
+                                                </a>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="/boards/default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" class="dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true"
+                       aria-expanded="false">
+                        알림ㆍ소식&nbsp;&nbsp;<i class="fa fa-angle-down" aria-hidden="true"></i>
+                    </a>
+                    <ul class="dropdown-menu full-with-dropdown-menu">
+                        <div class="container sm-w-auto">
+                            <div class="d-flex-md">
+                                <div class="one-depth-menu">
+                                    <div class="text-head-line-md color-on-surface">
+                                        알림ㆍ소식
+                                    </div>
+                                </div>
+                                <div class="two-depth-menu text-title-sm color-on-surface">
+                                    <a href="/boards/notice-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>공지사항</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    <a href="/boards/faq-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">
+                                        <li>
+                                            <div class="d-flex justify-content-between">
+                                                <div>자주 묻는 질문</div>
+
+                                            </div>
+                                        </li>
+                                    </a>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+    </header>
+    <main>
+        
+
+
+<section class="hero bg-primary-container">
+    <nav class="container" aria-label="Breadcrumb">
+        <ol class="d-flex text-body-md color-surface my-2-rem gap-5" itemscope
+            itemtype="https://schema.org/BreadcrumbList">
+            <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a href="/main.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" title="개방포털시스템 홈으로 이동" itemprop="item">
+                    <i class="fa fa-home mr-0-5-rem" aria-hidden="true"></i><span itemprop="name">홈</span>
+                </a>
+                <meta itemprop="position" content="1"/>
+            </li>
+            <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a href="/open-data/default.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" title="개방포털시스템 공공데이터 개방으로 이동"
+                   itemprop="item">
+                    <span itemprop="name">공공데이터 개방</span>
+                </a>
+                <meta itemprop="position" content="2"/>
+            </li>
+            <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a href="/open-data/data-list.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" title="개방포털시스템 공공데이터 제공 목록으로 이동"
+                   itemprop="item">
+                    <span itemprop="name">공공데이터 제공 목록</span>
+                </a>
+                <meta itemprop="position" content="3"/>
+            </li>
+            <li class="breadcrumb-item sr-only" itemprop="itemListElement" itemscope
+                itemtype="https://schema.org/ListItem">
+                <span itemprop="name" aria-current="page">중앙선거관리위원회_대통령선거 개표결과</span>
+                <meta itemprop="position" content="4"/>
+            </li>
+        </ol>
+        <header class="mt-5-rem">
+            <h1 class="text-display-md color-on-primary">
+                중앙선거관리위원회_대통령선거 개표결과
+            </h1>
+            <p class="text-title-sm color-surface ml-1-rem mt-1-6-rem white-dot-before">
+                제18~21대 대통령선거 투표구별 개표결과 ◆주기성◆
+            </p>
+            <div class="pl-1-rem my-2-rem d-flex justify-content-flex-start gap-8">
+                
+                    <div class="badge detail-page-type-badge text-title-sm-bold">
+                        파일
+                    </div>
+                
+                
+                    <div class="badge detail-page-type-badge text-title-sm-bold">
+                        주기성
+                    </div>
+                
+                
+                
+                    
+                        
+                            <div class="badge detail-page-tag-badge text-title-sm-bold">
+                                #개표결과
+                            </div>
+                        
+                            <div class="badge detail-page-tag-badge text-title-sm-bold">
+                                #대통령선거
+                            </div>
+                        
+                    
+                
+            </div>
+        </header>
+    </nav>
+</section>
+<section>
+    <div class="container my-candidate-search-detail">
+        <div class="mb-5-rem">
+            <div class="mb-3-3-rem">
+                <h2 class="mb-1-rem color-on-surface text-head-line-lg">
+                    기본 정보
+                </h2>
+                <div>
+                    <table class="table table-responsive data-detail-table">
+                        <caption class="sr-only">
+                            공공데이터 분류, 제공형태, 이용범위 등 기본 정보
+                        </caption>
+                        <tbody>
+                        
+                            <tr>
+                                <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                    분류
+                                </th>
+                                <td class="text-title-sm color-inverse-surface">
+                                    국가중점데이터
+                                </td>
+                            </tr>
+                        
+                        <tr>
+                            <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                데이터 유형
+                            </th>
+                            <td class="text-title-sm color-inverse-surface">
+                                파일데이터
+                            </td>
+                        </tr>
+                        
+                            <tr>
+                                <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                    데이터 한계
+                                </th>
+                                <td class="text-title-sm color-inverse-surface">
+                                    개표데이터 특성상 한계 없음
+                                </td>
+                            </tr>
+                        
+                        
+                            <tr>
+                                <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                    제공형태
+                                </th>
+                                <td class="text-title-sm color-inverse-surface">
+                                    공공데이터포털(CSV, JSON+XML) / 개방포털(XLSX)
+                                </td>
+                            </tr>
+                        
+                        
+                            <tr>
+                                <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                    비용부과 유무
+                                </th>
+                                <td class="text-title-sm color-inverse-surface">
+                                    
+                                        
+                                            무료
+                                        
+                                        
+                                    
+                                </td>
+                            </tr>
+                        
+                        
+                            <tr>
+                                <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                    이용허락 범위
+                                </th>
+                                <td class="text-title-sm color-inverse-surface">
+                                    이용허락범위 제한 없음
+                                </td>
+                            </tr>
+                        
+                        
+                            <tr>
+                                <th class="text-title-sm-bold color-on-surface bg-inverse-on-surface">
+                                    개방일자
+                                </th>
+                                <td class="text-title-sm color-inverse-surface">
+                                    
+                                    2025-06-26
+                                </td>
+                            </tr>
+                        
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+                <div>
+                    <h2 class="color-on-surface text-head-line-lg">
+                        첨부파일
+                    </h2>
+                    <p class="text-body-lg color-on-surface ml-1-rem mt-0-5-rem">
+                        ※ 본 페이지는 XLSX 형식의 자료를 제공하며, 오픈형식(CSV 등) 데이터는 [공공데이터포털 활용신청 바로가기]를 통해 제공됩니다.
+                    </p>
+                    <div>
+                        
+                            <div class="mt-2-rem">
+                                <a target="_blank"
+                                   href="/file-download.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1?attachFileId=66"
+                                   title="제21대 대통령선거 개표결과.xlsx 다운로드">
+                                    <div class="media-d-justify-content-between p-1-3-rem border-radius-8 border-surface-dim hover-text-color hover-border-black">
+                                        <span class="link-underline color-primary text-title-sm-bold">
+                                            제21대 대통령선거 개표결과.xlsx
+                                        </span>
+                                        <div class="responsive-mt-1-rem">
+                                            <span class="text-title-sm color-on-surface-variant">
+                                                다운로드 <i class="fa fa-download" aria-hidden="true"></i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        
+                            <div class="mt-2-rem">
+                                <a target="_blank"
+                                   href="/file-download.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1?attachFileId=6"
+                                   title="제20대 대통령선거 개표결과.xlsx 다운로드">
+                                    <div class="media-d-justify-content-between p-1-3-rem border-radius-8 border-surface-dim hover-text-color hover-border-black">
+                                        <span class="link-underline color-primary text-title-sm-bold">
+                                            제20대 대통령선거 개표결과.xlsx
+                                        </span>
+                                        <div class="responsive-mt-1-rem">
+                                            <span class="text-title-sm color-on-surface-variant">
+                                                다운로드 <i class="fa fa-download" aria-hidden="true"></i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        
+                            <div class="mt-2-rem">
+                                <a target="_blank"
+                                   href="/file-download.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1?attachFileId=5"
+                                   title="제19대 대통령선거 개표결과.xlsx 다운로드">
+                                    <div class="media-d-justify-content-between p-1-3-rem border-radius-8 border-surface-dim hover-text-color hover-border-black">
+                                        <span class="link-underline color-primary text-title-sm-bold">
+                                            제19대 대통령선거 개표결과.xlsx
+                                        </span>
+                                        <div class="responsive-mt-1-rem">
+                                            <span class="text-title-sm color-on-surface-variant">
+                                                다운로드 <i class="fa fa-download" aria-hidden="true"></i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        
+                            <div class="mt-2-rem">
+                                <a target="_blank"
+                                   href="/file-download.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1?attachFileId=4"
+                                   title="제18대 대통령선거 개표결과.xlsx 다운로드">
+                                    <div class="media-d-justify-content-between p-1-3-rem border-radius-8 border-surface-dim hover-text-color hover-border-black">
+                                        <span class="link-underline color-primary text-title-sm-bold">
+                                            제18대 대통령선거 개표결과.xlsx
+                                        </span>
+                                        <div class="responsive-mt-1-rem">
+                                            <span class="text-title-sm color-on-surface-variant">
+                                                다운로드 <i class="fa fa-download" aria-hidden="true"></i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        
+                    </div>
+                </div>
+            
+        </div>
+        <div class="mb-7-rem">
+            <div class="d-flex justify-content-center color-on-primary">
+                <a href="https://www.data.go.kr/data/15025528/fileData.do" target="_blank"
+                   rel="noopener noreferrer external">
+                    <div class="p-2-rem text-head-line-sm color-on-primary bg-primary border-radius-8 hover-border-black border-basic">
+                        공공데이터포털 활용신청 바로가기
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div>
+            <div class="p-2-rem border-radius-12 bg-surface-container-high">
+                <div class="media-d-justify-content-between">
+                    <div class="text-title-md color-on-surface-variant">
+                        이 페이지에 만족하시나요?
+                    </div>
+                    <div class="d-flex color-on-surface-variant text-title-sm evaluate-btn-wrapper responsive-mt-1-rem gap-12">
+                        <div id="evaluateSatisfied" class="evaluate-btn hover-border-black">
+                            <div>네</div>
+                            &nbsp;&nbsp;
+                            <div><i class="fa fa-smile-o" aria-hidden="true"></i></div>
+                        </div>
+                        <div id="evaluateUnSatisfied" class="evaluate-btn hover-border-black">
+                            <div>아니오</div>
+                            &nbsp;&nbsp;
+                            <div><i class="fa fa-frown-o" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+    <footer>
+        
+
+<div class="footer-border">
+    <div class="container fluid">
+        <div class="row text-title-sm color-inverse-surface footer-height unset-margin">
+            <div class="col-xs-12 col-md-4 footer-border-first hover-text-color">
+                <a href="http://data.go.kr" target="_blank">
+                    <div class="d-flex justify-content-between">
+                        <div>공공데이터포털</div>
+                        <div><i class="fa fa-plus" aria-hidden="true"></i></div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-md-4 footer-border-non-first hover-text-color">
+                <a href="http://info.nec.go.kr" target="_blank">
+                    <div class="d-flex justify-content-between">
+                        <div>선거통계시스템</div>
+                        <div><i class="fa fa-plus" aria-hidden="true"></i></div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-xs-12 col-md-4 footer-border-non-first hover-text-color">
+                <a href="http://nec.go.kr" target="_blank">
+                    <div class="d-flex justify-content-between">
+                        <div>중앙선거관리위원회</div>
+                        <div><i class="fa fa-plus" aria-hidden="true"></i></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="bg-inverse-surface">
+    <div class="container">
+        <div class="pt-3-5-rem pb-24  color-inverse-on-surface">
+            <div class="d-flex flex-column text-title-sm">
+                <div>
+                    <img src="/image/renewal/footer_nec_logo.png;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1" alt="중앙선거관리위원회">
+                </div>
+                <div class="mt-3-5-rem">
+                    <p>[13809] 경기도 과천시 홍촌말로 44 중앙선거관리위원회</p>
+                    <p><span class="text-title-sm-bold">대표전화</span> <a href="tel:02-503-1114">02-503-1114</a></p>
+                    <p><span class="text-title-sm-bold">선거 법질의·신고제보</span> 국번없이 <a href="tel:1390">1390</a></p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="d-flex justify-content-between text-label-lg">
+                <div>
+                    <a class="px-0-4-rem" href="/personal-info.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">개인정보처리방침</a>
+                    <a class="px-0-4-rem" href="/spec/index-ko.html;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1">온톨로지명세서</a>
+                </div>
+                <div>
+                    COPYRIGHT © National Election Commission, All Rights Reserved. 본 사이트는 IE9 이상, 크롬에 최적화 되어 있습니다.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </footer>
+</div>
+
+
+
+
+<script src="/js/jquery-1.12.4.min.js"></script>
+<script src="/js/renewal-common.js"></script>
+<script src="/js/bootstrap.min.js"></script>
+
+    <meta name="robots" content="index,follow"/>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            document.title = "중앙선거관리위원회_대통령선거 개표결과 - 파일데이터 | 국가선거정보 개방포털시스템";
+            var duplicatedEvaluate = false;
+            $('.evaluate-btn').on('click', function () {
+                if (duplicatedEvaluate) {
+                    alert("이미 평가가 완료되었습니다.\n평가에 참여해주셔서 감사합니다.");
+                    return;
+                }
+                duplicatedEvaluate = true;
+                var clickedId = $(this).attr('id');
+                var score;
+                var pageTarget = 'File';
+                if (clickedId === 'evaluateSatisfied') {
+                    score = 3;
+                } else {
+                    score = 1;
+                }
+                $.ajax({
+                    url: "/api/stat/evaluate-page.do;jsessionid=zGi91UVapru7U2k6FLlnU1rR7SRKZCCSbD9abUUg2aYUSoCajDKvuBcJy8Czi71M.elecapp8_servlet_engine1",
+                    data: JSON.stringify({evaluatePageTarget: pageTarget, score: score}),
+                    type: "POST",
+                    contentType: "application/json",
+                    success: function (success) {
+                        if (success) {
+                            alert("평가에 참여해주셔서 감사합니다.");
+                        } else {
+                            alert("잠시후에 다시 시도해 주세요.");
+                            duplicatedEvaluate = false;
+                        }
+                    },
+                    error: function (e) {
+                        duplicatedEvaluate = false;
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
