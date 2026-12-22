@@ -160,7 +160,7 @@ The archive CSVs are the competition's published files (`03-분석/raw/manifest_
 
 ### About this public copy
 
-`package/` is the submitted package as it stood on 17 December 2026, with internal working notes, agent references and personal contact details removed for publication. The data, analysis code, figures and official source captures are unchanged. The author's contact e-mail is not published; it was supplied through the entry form.
+`package/` is the submitted package as it stood on 17 December 2026, with internal working notes, agent references and personal contact details removed for publication. The data, analysis code, figures and official source captures are unchanged. The author's contact e-mail is listed at the top of this README and was supplied through the entry form.
 
 The v1 audit snapshot (`package/05-업그레이드-651/02-감사/v1_SHA256SUMS.txt`) keeps the original hashes. `verify_651_upgrade.py` re-checks every v1 file except the working notes and scripts that were edited for this public copy, and reports **88 PASS / 0 FAIL** (`package/05-업그레이드-651/06-증빙/verify_651_upgrade.log`). Checks that depend on private working records are not part of the public package. The v1 self-check reports **75 PASS / 0 FAIL** on this copy.
 
