@@ -35,7 +35,7 @@ OUTDIR = os.path.join(BASE, "05-출품")
 # Files edited for the public copy (internal working notes and personal details removed).
 PUBLIC_EDITS = {
     "00-README.md", "01-검증/00_요강-대조표.md", "01-검증/01_자격-판정.md",
-    "01-검증/02_중복-검증.md", "01-검증/03_후보-전수표.md", "01-검증/05_일정-역산.md",
+    "01-검증/02_중복-검증.md", "01-검증/05_일정-역산.md",
     "02-기획/02_정직한-한계.md", "03-분석/scripts/make_figs_520.py",
     "03-출품/repo/analysis/make_figs_520.py", "03-출품/repo/analysis/verify_520.py",
     "03-출품/repo/entry/SUBMISSION.md", "03-출품/참가신청_입력값.md",
@@ -43,7 +43,7 @@ PUBLIC_EDITS = {
     "06-증빙/SHA256SUMS.txt", "06-증빙/verify_520.json", "06-증빙/verify_520.log",
     "06-증빙/verify_520.py", "06-증빙/검증결과.md",
 }
-REMOVED = {"06-증빙/ledger_entry_520.md"}
+REMOVED = {"06-증빙/ledger_entry_520.md", "01-검증/03_후보-전수표.md"}
 
 P, F = [], []
 
@@ -112,7 +112,7 @@ def main():
             continue
         for f in fn:
             cur.add(os.path.relpath(os.path.join(dp, f), ROOT))
-    check("A v1 파일 집합 동일 (공개 정리로 삭제한 내부 기록 1건 제외)",
+    check("A v1 파일 집합 동일 (공개 정리로 삭제한 내부 기록 제외)",
           cur == snap_set - REMOVED, f"{len(cur)} vs {len(snap_set - REMOVED)}")
 
     # ================================================================ B. 공식 원문 매니페스트
