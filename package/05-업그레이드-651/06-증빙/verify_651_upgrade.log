@@ -1,4 +1,4 @@
-PASS A v1 스냅샷 110파일 중 공개 정리 18건·삭제 2건 외 SHA-256 동일  — changed=[]
+PASS A v1 스냅샷 109파일 중 공개 정리 18건·삭제 1건 외 SHA-256 동일  — changed=[]
 PASS A v1 파일 집합 동일 (공개 정리로 삭제한 내부 기록 제외)  — 108 vs 108
 PASS B 공식 원문 매니페스트 13파일 해시·크기 일치  — []
 PASS B NEC XLSX 4·MOIS XLSX 4 존재  — 4/4

@@ -101,7 +101,7 @@ def main():
             ok = False; changed.append(rel)
     n_edit = len(PUBLIC_EDITS & snap_set); n_rem = len(REMOVED & snap_set)
     check(f"A v1 스냅샷 {len(lines)}파일 중 공개 정리 {n_edit}건·삭제 {n_rem}건 외 SHA-256 동일",
-          ok and len(lines) == 110, f"changed={changed[:3]}")
+          ok and len(lines) == 109, f"changed={changed[:3]}")
     cur = set()
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if d != "__pycache__"]

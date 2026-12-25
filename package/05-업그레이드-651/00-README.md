@@ -47,7 +47,7 @@ v1의 수치·논리 오류 **5건을 정정·4건을 보완**했으며, **랜�
     mois_official/ mois_2012-11·2017-04·2022-02·2025-05.xlsx (행안부 주민등록인구)
   02-감사/
     v1_감사-결과.md · v1_감사_정정표.csv
-    v1_SHA256SUMS.txt (v1 110파일) · v1_snapshot_meta.json · v1_verify_520_rerun.log
+    v1_SHA256SUMS.txt (v1 109파일) · v1_snapshot_meta.json · v1_verify_520_rerun.log
   03-분석/
     scripts/ analyze_651.py · make_figs_651.py · build_report_651.py
     data/    results_651.json
