@@ -4,7 +4,7 @@
 
 **Entry for the 18th–21st Presidential Election Data Analysis Competition** (Electoral Insights Hub / OhMyCode LLC, 2026)
 **Topic 1**: ballot-sorter operation and K-value analysis · **Elections covered:** 18th (2012), 19th (2017); the 20th and 21st archives were checked for whether the metric exists at all
-**Author:** Junseong Park (박준성), individual entry · 2022390635@korea.ac.kr · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3 · Korean title: 「K는 단위 없이는 숫자가 아니다 — 18·19대 대선 투표지분류기 아카이브 재계산, 공식 원자료 대조와 통계 감사」
+**Author:** Junseong Park (박준성), individual entry · junseongparkcom@gmail.com · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3 · Korean title: 「K는 단위 없이는 숫자가 아니다 — 18·19대 대선 투표지분류기 아카이브 재계산, 공식 원자료 대조와 통계 감사」
 
 ![The same ballots under different aggregation rules](package/05-업그레이드-651/03-분석/figs/f5_집계방식.png)
 
