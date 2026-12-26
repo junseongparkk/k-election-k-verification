@@ -180,6 +180,10 @@ AI tools were used for coding, computation and drafting, as the rules allow (rul
 * Column semantics for the 20th/21st files rely on the provider's report; they are not used to compute K.
 * No comparison with the original tally-sheet scans was made; the objects of verification are the tabular archives and the NEC/MOIS official files.
 
+## License
+
+MIT — see [`LICENSE`](LICENSE). The license covers the author's analysis code, figures and written text in this repository. Official source captures and raw data files from NEC, MOIS and the published archives are public records of their original publishers and are included as source evidence, not relicensed here.
+
 ## Sources
 
 * 18th archive: https://storage.googleapis.com/k18-archive/index.html (`data.csv`, `results/results.csv`)
