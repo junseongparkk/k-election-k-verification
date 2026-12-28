@@ -4,7 +4,7 @@
 
 **Entry for the 18th–21st Presidential Election Data Analysis Competition** (Electoral Insights Hub / OhMyCode LLC, 2026)
 **Topic 1**: ballot-sorter operation and K-value analysis · **Elections covered:** 18th (2012), 19th (2017); the 20th and 21st archives were checked for whether the metric exists at all
-**Author:** Junseong Park (박준성), individual entry · junseongparkcom@gmail.com · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3 · Korean title: 「K는 단위 없이는 숫자가 아니다 — 18·19대 대선 투표지분류기 아카이브 재계산, 공식 원자료 대조와 통계 감사」
+**Author:** Junseong Park (박준성), individual entry · junseongparkcom@gmail.com · github.com/junseongparkk · linkedin.com/in/junseong-park-970b592b3 · Korean title: 「K는 단위 없이는 숫자가 아니다 · 18·19대 대선 투표지분류기 아카이브 재계산, 공식 원자료 대조와 통계 감사」
 
 ![The same ballots under different aggregation rules](package/05-업그레이드-651/03-분석/figs/f5_집계방식.png)
 
@@ -75,7 +75,7 @@ Seven findings, each traceable to a published record:
 | 2 | K is **aggregation-dependent**: pooled **1.394** [1.334–1.455] vs. district mean **1.481** [1.456–1.507]; median 1.467; random-effects 1.467 [1.441–1.493], 95% prediction interval [1.129, 1.905]. | same, 5,000 bootstrap resamples (seed 20261217) |
 | 3 | **The 19th election repeats the aggregation gap**: district mean − pooled = **+6.08%** (250 districts) vs. the 18th's **+6.24%**; at valid counting-unit level +13.7%. | `k19_data.csv` |
 | 4 | **Direction, stated precisely**: under the same numerator convention (conservative/liberal), log-K rises with the conservative candidate's district share in both elections: 18th **+0.295**, 19th **+0.238**, difference p = 0.36. This is a **between-province** association (r = 0.676, p = 0.003); **within** provinces the slope is −0.036 (p = 0.86) in the 18th and −0.725 (p < 1e-8) in the 19th. It is not a within-district rule and not a cause. | `k18_data.csv`, `k19_data.csv` |
-| 5 | At counting-unit scale K is mostly **noise**: 82% of the 13,949 units in the 19th election have fewer than 30 unclassified Moon ballots (median 17). Corrected dispersion ratio (observed SD ÷ √mean predicted variance): 19th smallest deciles 0.99, 1.13, 1.04 — indistinguishable from Poisson; 18th districts 1.41–4.14× (I² = 92.6%). | `k19_data.csv`, `k18_data.csv` |
+| 5 | At counting-unit scale K is mostly **noise**: 82% of the 13,949 units in the 19th election have fewer than 30 unclassified Moon ballots (median 17). Corrected dispersion ratio (observed SD ÷ √mean predicted variance): 19th smallest deciles 0.99, 1.13, 1.04, indistinguishable from Poisson; 18th districts 1.41–4.14× (I² = 92.6%). | `k19_data.csv`, `k18_data.csv` |
 | 6 | The series **stops at the 19th election**. The 20th and 21st archives publish per-candidate classified / re-check / final columns but **no per-candidate unclassified column** (0 / 0), so K cannot be computed for them. | `k20`/`k21` digitization CSVs |
 | 7 | **The electorate denominator checks out too**: official electors are 79.54% → 82.13% → 85.61% → 86.76% of the Ministry of the Interior's resident-registration population across the four elections; in **501/501 matched districts** electors < population, and district elector sums equal the official counts exactly. | MOIS resident population ×4 |
 
@@ -137,7 +137,7 @@ package/                                   the complete audited package (source 
     05-출품/                                README_v2, entry-form values (Korean + English), scoring-criteria crosswalk
     06-증빙/                                verify_651_upgrade.py, its JSON/log output, SHA-256 sums, verification summary
   06-증빙/                                  v1 verification output
-  08-final-695/                             **the v3 set** — English report, English and Korean appendix,
+  08-final-695/                             **the v3 set**: English report, English and Korean appendix,
                                             demo video, data, scripts and verify_695.py
   09-final-702/                             **the final set (v3.1)**: English report with interpretation boxes, English and
                                             Korean appendix, demo video, data, scripts and verify_702.py
@@ -182,7 +182,7 @@ AI tools were used for coding, computation and drafting, as the rules allow (rul
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). The license covers the author's analysis code, figures and written text in this repository. Official source captures and raw data files from NEC, MOIS and the published archives are public records of their original publishers and are included as source evidence, not relicensed here.
+MIT; see [`LICENSE`](LICENSE). The license covers the author's analysis code, figures and written text in this repository. Official source captures and raw data files from NEC, MOIS and the published archives are public records of their original publishers and are included as source evidence, not relicensed here.
 
 ## Sources
 
@@ -199,13 +199,13 @@ MIT — see [`LICENSE`](LICENSE). The license covers the author's analysis code,
 
 ## 한국어 요약
 
-2017년 글은 18대 K를 "1.5"라고 적었고, 그 뒤로 이 값은 하나의 숫자처럼 인용돼 왔다. 이 출품은 그 해석을 옮기지 않고, 공개 아카이브의 네 카운트에서 K를 다시 계산해 **같은 표가 여러 개의 K를 낸다**는 것을 보인다 — 전국 합산 **1.394**, 251개 구 평균 **1.481**, 중앙값 **1.467**, 랜덤효과 요약 **1.467 [1.441–1.493]**. 평균과 합산의 차 0.087의 짝지은 부트스트랩 95% 구간은 [0.034, 0.141]로 0을 포함하지 않고, 그 차의 **88.3%는 가중**에서 온다: 미분류 문재인 표가 적은(작은) 구에서 K가 크고(ρ = −0.479), 표 수로 가중하면 그 비중이 줄어든다. 같은 집계 의존성은 19대 구·시군에서도 **+6.08%**(18대 +6.24%)로 반복된다.
+2017년 글은 18대 K를 "1.5"라고 적었고, 그 뒤로 이 값은 하나의 숫자처럼 인용돼 왔다. 이 출품은 그 해석을 옮기지 않고, 공개 아카이브의 네 카운트에서 K를 다시 계산해 **같은 표가 여러 개의 K를 낸다**는 것을 보인다: 전국 합산 **1.394**, 251개 구 평균 **1.481**, 중앙값 **1.467**, 랜덤효과 요약 **1.467 [1.441–1.493]**. 평균과 합산의 차 0.087의 짝지은 부트스트랩 95% 구간은 [0.034, 0.141]로 0을 포함하지 않고, 그 차의 **88.3%는 가중**에서 온다: 미분류 문재인 표가 적은(작은) 구에서 K가 크고(ρ = −0.479), 표 수로 가중하면 그 비중이 줄어든다. 같은 집계 의존성은 19대 구·시군에서도 **+6.08%**(18대 +6.24%)로 반복된다.
 
 방향은 더 좁게 쓴다. 두 대선을 같은 분자 규칙(보수/진보)으로 맞추면 log K의 기울기는 18대 +0.295, 19대 +0.238로 같지만(차이 p = 0.36), 이는 **시도 간** 상관(r = 0.676, p = 0.003)이고 시도 안에서는 18대 −0.036(p = 0.86)·19대 −0.725(p < 1e-8)로 사라지거나 뒤집힌다. 인과나 개별 구의 규칙으로 읽지 않는다.
 
 19대 개표단위 13,949개의 82%는 미분류 문재인 표가 30표 미만이어서 단위 K는 사실상 포아송 잡음이다(보정 분산비 0.99·1.13·1.04). 18대 구 K는 포아송 기대의 1.41–4.14배로 실제 이질성이 있다(I² = 92.6%). 20·21대 판독값에는 후보별 미분류 열이 없어 K를 만들 수 없다.
 
-검증은 다섯 겹이다. ① K를 구성요소에서 재계산(공개 K열과 최대 2.2e-16) ② 아카이브 결과 CSV를 **선관위 공식 개표 XLSX 4종**과 행·필드 전수 대조 — **85,523행, 1,210,077 숫자 셀, 불일치 0** ③ 18대 구 합계를 선관위 공식 파일과 5개 필드 대조(251/251) ④ **행정안전부 주민등록인구** 4개월·501개 구 대조(선거인수<인구 501/501, 선거인수 합계 공식값과 정확히 일치) ⑤ 19대 CSV를 행구분으로 재조립해 잔차 2,159표를 봉화군으로 특정. 모든 수치는 `results_651.json` 하나에서 나오고, `verify_651_upgrade.py`가 원자료에서 다시 계산해 대조한다.
+검증은 다섯 겹이다. ① K를 구성요소에서 재계산(공개 K열과 최대 2.2e-16) ② 아카이브 결과 CSV를 **선관위 공식 개표 XLSX 4종**과 행·필드 전수 대조: **85,523행, 1,210,077 숫자 셀, 불일치 0** ③ 18대 구 합계를 선관위 공식 파일과 5개 필드 대조(251/251) ④ **행정안전부 주민등록인구** 4개월·501개 구 대조(선거인수<인구 501/501, 선거인수 합계 공식값과 정확히 일치) ⑤ 19대 CSV를 행구분으로 재조립해 잔차 2,159표를 봉화군으로 특정. 모든 수치는 `results_651.json` 하나에서 나오고, `verify_651_upgrade.py`가 원자료에서 다시 계산해 대조한다.
 
 **v1에서 고친 것**: ① 19대 단위 K<1 86.7% → 유효 13,333 기준 **86.15%** ② 제외 616 = 0셀 588 + 결측 28 ③ 분산비 분모를 중앙 SE → √기대분산 ④ 고정효과 1.4287 → 랜덤효과 1.4667 ⑤ 19대 합산의 분모 혼용(유효 기준 0.6209). 보완: 방향의 시도 간/내 층위, 19대 기울기 부호 정렬(+0.238), 1.5의 위치(56.6백분위), K<1 분모 명시.
 
